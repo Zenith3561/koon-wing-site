@@ -513,11 +513,9 @@ def page_products():
         <table class="spec" style="margin-top:var(--gap-md)">
           <tbody>
             <tr><th>{t("Typical build", "常用結構")}</th><td>{d['build']}</td></tr>
-            <tr><th>{t("Options", "可選項目")}</th><td>{d['options']}</td></tr>
-            <tr><th>{t("Order size", "訂購量")}</th><td>{t("Flexible — tell us your quantity and we will quote it", "彈性處理——告知數量，我們即可報價")}</td></tr>
           </tbody>
         </table>
-        <div class="btn-row"><a class="btn btn-ghost" href="contact.html">{t("Quote this format →", "索取此類報價 →")}</a></div>
+        <div class="btn-row" style="margin-top:var(--gap-sm)"><a class="btn btn-ghost" href="contact.html">{t("Quote this format →", "索取此類報價 →")}</a></div>
       </div>
     </article>"""
 
@@ -530,7 +528,7 @@ def page_products():
   <div class="container">
     <p class="eyebrow">{t("Our products", "我們的產品")}</p>
     <h1>{t("Ten formats we build most often.", "我們最常生產的十種形式。")}</h1>
-    <p class="lead">{t("Each format below can be made to your artwork, your finish and your packaging. Specifications listed are the common build and the options available — final specification is confirmed on your sample before production.", "以下每一種形式，均可按您的圖稿、表面處理與包裝製作。所列規格為常見結構及可選項目，最終規格於樣本確認階段落實。")}</p>
+    <p class="lead">{t("Each format below can be made to your artwork, your finish and your packaging. What follows is the common build for each format — the final specification is confirmed on your sample before production, and quantity is quoted per project.", "以下每一種形式，均可按您的圖稿、表面處理與包裝製作。所列為該形式的常見結構，最終規格於樣本確認階段落實；數量按項目報價。")}</p>
   </div>
 </section>
 <section class="section" style="padding-top:0">
