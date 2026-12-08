@@ -452,9 +452,9 @@ def page_home():
       {feat("pencil", "Design done here", "設計在澳門及香港完成",
             "Artwork and structural design are handled in Macau and Hong Kong, in your timezone, in Chinese or English.",
             "圖稿與結構設計均在澳門及香港處理，與您同一時區，中英文皆可溝通。")}
-      {feat("layers", "Vetted production partners", "經篩選的合作工廠",
-            "We do not run a factory. We place work with specialist manufacturers and stay accountable for the result.",
-            "我們不設自家工廠，而是把工作交予專門的製造商，並為最終成品負責。")}
+      {feat("layers", "Process-matched production", "按工藝匹配的產線",
+            "Each job goes to the line that specialises in that craft — and we stay accountable for the result.",
+            "每件工作交到專做該門手藝的產線，最終成品由我們負責。")}
       {feat("check", "Sample before production", "先確認樣本，後生產",
             "Nothing runs until you have approved a physical pre-production sample in writing.",
             "未經您書面確認實物試產樣本，不會開始任何生產。")}
@@ -601,10 +601,9 @@ def page_showcase():
 
 def page_about():
     faq = [
-        ("“Do you make it yourselves?”", "「產品是你們自己生產的嗎？」",
-         "No. We design and manage; specialist partner factories produce. We stay responsible for the "
-         "spec, the sample and the inspection.",
-         "不是。我們負責設計與管理，由專門的合作工廠生產。規格、樣本與檢查，全由我們負責到底。"),
+        ("“Who is responsible for production and quality?”", "「生產與品質由誰負責？」",
+         "Us, end to end. The specification, the approved sample and the item-by-item pre-shipment check all sit with one team in Macau and Hong Kong; production is placed on the line that specialises in that craft, and the finished goods are our responsibility.",
+         "我們。規格、確認樣本、出貨前逐項對辦，全部在我們手上——生產則按工藝交到專做該門手藝的產線，成品責任由我們承擔。"),
         ("“What is the minimum order?”", "「最低訂購量是多少？」",
          "It depends entirely on the format and the tooling involved. Tell us the quantity you actually "
          "want and we will tell you honestly whether it is workable.",
@@ -623,8 +622,8 @@ def page_about():
     spec = [
         ("Based in", "所在地", "Macau &amp; Hong Kong", "澳門 · 香港"),
         ("Model", "經營模式",
-         "Design and project management in Macau; production placed with partner factories",
-         "設計及項目管理於澳門進行；生產交予合作工廠"),
+         "Design, tooling and sample approval in Macau & Hong Kong",
+         "設計、打樣、對辦：澳門及香港"),
         ("Materials", "材質",
          "Zinc alloy, brass, stainless steel, aluminium, cast acrylic, wood",
          "鋅合金、黃銅、不鏽鋼、鋁、鑄造亞加力、木材"),
@@ -653,7 +652,7 @@ def page_about():
     <div>
       <h2 style="font-size:clamp(24px,2.8vw,34px)">{t("What we do", "我們的業務")}</h2>
       <p class="lead" style="margin-top:var(--gap-md)">{t("Koon Wing Product takes a brand's idea for a physical gift and carries it through to boxed, delivered goods. That means artwork prepared to production spec, tooling cut, a physical sample approved, production placed with the right specialist factory, and quality checked against the approved sample before shipping.", "冠榮製品把品牌對實體禮品的構想，一直做到裝盒交付為止。當中包括：按生產規格準備圖稿、開模、確認實物樣本、把生產交予合適的專門工廠，並在出貨前對照確認樣本檢查品質。")}</p>
-      <p class="lead" style="margin-top:var(--gap-md)">{t("We are deliberately direct about the model: <strong>we do not own a factory.</strong> We design and manage across Macau and Hong Kong, and we place production with manufacturing partners in mainland China who specialise in the exact process a piece needs — die-striking and enamelling are not the same trade as acrylic casting or vacuum drinkware. Being independent of any single plant is what lets us put a job where it will come out best, rather than where it happens to fit.", "我們對經營模式說得很直接：<strong>我們沒有自己的工廠。</strong>設計與管理在澳門及香港進行，生產則交予中國內地的合作工廠——衝壓與琺瑯，跟亞加力鑄造或真空保溫器具，本來就不是同一門手藝。正因為不隸屬任何單一工廠，我們才可以把每件工作交到最適合的地方，而不是硬塞進現成的產線。")}</p>
+      <p class="lead" style="margin-top:var(--gap-md)">{t("Every job goes to the line that does it best. Die-striking and enamelling, acrylic casting and vacuum drinkware each need different tooling and different hands. We work from Macau and Hong Kong on artwork, tooling, sample approval and the pre-shipment check, then place production on the line that specialises in that exact craft — so each piece is made where it comes out best, rather than squeezed into whatever line happens to be free. Quality and delivery stay with one team, from first sketch to boxed goods.", "每件工作，交到最適合的產線。衝壓與琺瑯、亞加力鑄造、真空保溫器具，需要的機台與師傅並不相同。我們在澳門與香港負責圖稿、開模、打樣與出貨前對辦，再按您要的效果，把生產安排在專做該門手藝的產線——所以每件貨都在最合適的地方做出來，而不是硬塞進一條現成產線。品質與交期，由我們一個團隊跟到底。")}</p>
     </div>
     <div>
       <figure style="margin:0">
