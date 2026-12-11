@@ -92,30 +92,56 @@
     });
   }
 
-  /* ── gallery filter ─────────────────────────────────────────── */
-  var filters = document.querySelectorAll('.filter');
+  /* ── two-layer filter: kind → material ──────────────────────────
+     Without JS every sample stays visible and the material row stays hidden. */
+  var kindBtns = document.querySelectorAll('.filters-kind .filter');
+  var matRow = document.querySelector('.filters-mat');
+  var matBtns = document.querySelectorAll('.filters-mat .filter');
+  var statusEl = document.querySelector('.filter-status');
   var shots = document.querySelectorAll('.gallery .shot');
-  if (filters.length && shots.length) {
-    filters.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var key = btn.dataset.filter;
-        filters.forEach(function (b) {
-          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
-        });
-        shots.forEach(function (s) {
-          s.hidden = !(key === 'all' || s.dataset.series === key);
-        });
-        visible = [].slice.call(shots).filter(function (s) { return !s.hidden; });
-      });
+  var sel = { kind: 'all', mat: null };
+  var visible = [].slice.call(shots);   // lightbox steps through what is shown
+
+  function applyFilter() {
+    kindBtns.forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.kind === sel.kind ? 'true' : 'false');
     });
+    if (matRow) { matRow.hidden = sel.kind === 'all'; }
+    matBtns.forEach(function (b) {
+      b.hidden = b.dataset.kind !== sel.kind;
+      b.setAttribute('aria-pressed', b.dataset.mat === sel.mat ? 'true' : 'false');
+    });
+    shots.forEach(function (s) {
+      var kindOk = sel.kind === 'all' || s.dataset.kind === sel.kind;
+      var matOk = !sel.mat || (' ' + s.dataset.mats + ' ').indexOf(' ' + sel.mat + ' ') !== -1;
+      s.hidden = !(kindOk && matOk);
+    });
+    visible = [].slice.call(shots).filter(function (s) { return !s.hidden; });
+    if (statusEl) { statusEl.textContent = statusEl.dataset.fmt.replace('%d', visible.length); }
   }
+
+  kindBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var k = btn.dataset.kind;
+      // tapping the selected kind goes back to All; a kind change clears material
+      sel.kind = (k === 'all' || k === sel.kind) ? 'all' : k;
+      sel.mat = null;
+      applyFilter();
+    });
+  });
+  matBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      sel.mat = btn.dataset.mat === sel.mat ? null : btn.dataset.mat;
+      applyFilter();
+    });
+  });
+  if (shots.length) { applyFilter(); }
 
   /* ── lightbox ───────────────────────────────────────────────── */
   var lb = document.querySelector('.lb');
   if (!lb || !shots.length) return;
   var lbImg = lb.querySelector('img');
   var lbCap = lb.querySelector('.lb-cap');
-  var visible = [].slice.call(shots);
   var idx = 0;
   var lastFocus = null;
 

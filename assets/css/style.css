@@ -169,6 +169,14 @@ a.card:hover .card-media img{transform:scale(1.035)}
   font-size:13.5px;color:var(--muted);transition:.18s}
 .filter:hover{border-color:var(--fg);color:var(--fg)}
 .filter[aria-pressed=true]{background:var(--fg);border-color:var(--fg);color:#fff}
+/* two-layer filter: kind row, then material row (JS only) */
+[hidden]{display:none!important}
+.filters-mat{margin-top:calc(var(--gap-sm) * -1)}
+.filter .n{font-family:var(--font-mono);font-size:11.5px;opacity:.75;margin-left:2px}
+.filter-status{font-size:14px;color:var(--muted);margin:0 0 var(--gap-lg)}
+.kind-h{font-size:var(--fs-h3);margin:var(--gap-xl) 0 0;padding-top:var(--gap-md);border-top:1px solid var(--border)}
+.kind-h:first-child{margin-top:0}
+.mat-tags{font-size:14px;color:var(--muted);margin-top:var(--gap-sm)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:var(--gap-md)}
 .shot{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--navy-tint);
   aspect-ratio:4/3;padding:0;position:relative;margin:0}

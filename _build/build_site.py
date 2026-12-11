@@ -302,6 +302,102 @@ SERIES = [
 BY_KEY = {s["key"]: s for s in SERIES}
 
 
+# ── two-layer filter: kind (種類) × material (材質) ───────────────────────
+# Layer 1 = kind. Every format sits in exactly one kind (asserted below).
+KINDS = [
+    dict(key="pins", en="Badges & Pins", zh="徽章胸針",
+         members=["lapel-pin", "fridge-magnet", "wristband"]),
+    dict(key="keyrings", en="Keychains & Tags", zh="匙扣與吊牌",
+         members=["keychain", "enamel-keychain", "rubber-keychain"]),
+    dict(key="barware", en="Coasters & Barware", zh="杯墊與吧檯",
+         members=["bottle-opener", "coaster-metal", "coaster-enamel", "coaster-acrylic", "coaster-cork"]),
+    dict(key="writing", en="Writing", zh="書寫工具",
+         members=["pen", "bookmark"]),
+    dict(key="accessories", en="Accessories", zh="配件",
+         members=["tie-clip", "cufflinks", "glasses-case", "card-holder"]),
+    dict(key="packaging", en="Packaging & Gifts", zh="包裝與禮品",
+         members=["perfume", "tumbler", "trophy"]),
+    dict(key="travel", en="Pet & Travel", zh="寵物與旅行",
+         members=["pet-tag", "luggage-tag"]),
+]
+KIND_BY = {k["key"]: k for k in KINDS}
+
+# Layer 2 = material. Whitelist: slug -> (en, zh). Do not add words without approval.
+MATERIALS = {
+    "enamel": ("Enamel", "琺瑯"),
+    "acrylic": ("Acrylic", "亞加力"),
+    "zinc-alloy": ("Zinc alloy", "鋅合金"),
+    "brass": ("Brass", "黃銅"),
+    "stainless-steel": ("Stainless steel", "不鏽鋼"),
+    "aluminium": ("Aluminium", "鋁"),
+    "wood": ("Wood", "木"),
+    "leather": ("Leather", "皮革"),
+    "silicone": ("Silicone", "矽膠"),
+    "cork": ("Cork", "軟木"),
+    "glass": ("Glass", "玻璃"),
+    "tin": ("Tin", "鐵罐"),
+}
+assert len(MATERIALS) == 12, "material whitelist must have exactly 12 entries"
+
+# format -> (primary material, secondary material or None). Primary is unique per format.
+FORMAT_MATERIALS = {
+    "lapel-pin": ("zinc-alloy", "enamel"),
+    "keychain": ("acrylic", None),
+    "tie-clip": ("stainless-steel", "brass"),
+    "pen": ("brass", None),
+    "bookmark": ("stainless-steel", "brass"),
+    "bottle-opener": ("wood", "enamel"),
+    "coaster-metal": ("aluminium", "cork"),
+    "coaster-enamel": ("brass", "enamel"),
+    "coaster-acrylic": ("acrylic", None),
+    "pet-tag": ("enamel", "zinc-alloy"),
+    "enamel-keychain": ("zinc-alloy", "enamel"),
+    "rubber-keychain": ("silicone", None),
+    "wristband": ("silicone", None),
+    "fridge-magnet": ("enamel", None),
+    "cufflinks": ("brass", "enamel"),
+    "trophy": ("zinc-alloy", "wood"),
+    "glasses-case": ("leather", "aluminium"),
+    "card-holder": ("leather", "stainless-steel"),
+    "luggage-tag": ("leather", "stainless-steel"),
+    "perfume": ("glass", "enamel"),
+    "tumbler": ("stainless-steel", "tin"),
+    "coaster-cork": ("cork", None),
+}
+
+KIND_OF = {}
+for _k in KINDS:
+    for _m in _k["members"]:
+        assert _m not in KIND_OF, "format in two kinds: " + _m
+        KIND_OF[_m] = _k["key"]
+assert set(KIND_OF) == set(BY_KEY) and len(KIND_OF) == 22, "kinds must cover all 22 formats"
+assert set(FORMAT_MATERIALS) == set(BY_KEY), "every format needs a material entry"
+for _key, (_pri, _sec) in FORMAT_MATERIALS.items():
+    assert _pri in MATERIALS and (_sec is None or (_sec in MATERIALS and _sec != _pri)), _key
+
+
+def kname(k):
+    return k["en"] if LANG == "en" else k["zh"]
+
+
+def mname(m):
+    return MATERIALS[m][0] if LANG == "en" else MATERIALS[m][1]
+
+
+def format_mats(key):
+    pri, sec = FORMAT_MATERIALS[key]
+    return [m for m in (pri, sec) if m]
+
+
+def kind_material_counts(kind_key):
+    """material -> number of photos (in this kind) whose format carries that material."""
+    counts = {}
+    for key in KIND_BY[kind_key]["members"]:
+        for m in format_mats(key):
+            counts[m] = counts.get(m, 0) + len(MAN[key])
+    return {m: counts[m] for m in MATERIALS if m in counts}
+
+
 def sname(s):
     return s[LANG]["name"]
 
@@ -630,7 +726,11 @@ def page_home():
 
 def page_products():
     rows = ""
-    for i, s in enumerate(SERIES):
+    order = [(k, key) for k in KINDS for key in k["members"]]
+    for i, (k, key) in enumerate(order):
+        s = BY_KEY[key]
+        if i == 0 or order[i - 1][0] is not k:
+            rows += f'\n    <h2 class="kind-h" id="{k["key"]}">{kname(k)}</h2>'
         n = len(MAN[s["key"]])
         pics = [1, 2, 3] if n >= 3 else list(range(1, n + 1))
         media = "".join(
@@ -641,7 +741,7 @@ def page_products():
     <article class="prow{" rev" if i % 2 else ""}" id="{s['key']}">
       <div class="prow-media{' one' if n == 1 else (' two' if n == 2 else '')}">{media}</div>
       <div class="prow-body">
-        <p class="eyebrow">{i + 1:02d} · {s['group'].upper()}</p>
+        <p class="eyebrow">{i + 1:02d} · {kname(k).upper()}</p>
         <h2 style="font-size:clamp(24px,2.6vw,34px)">{d['name']}</h2>
         <p class="cn-sub">{s['zh' if LANG == 'en' else 'en']['name']}</p>
         <p class="lead" style="font-size:16px;margin-top:var(--gap-md)">{d['blurb']}</p>
@@ -650,6 +750,7 @@ def page_products():
             <tr><th>{t("Typical build", "常用結構")}</th><td>{d['build']}</td></tr>
           </tbody>
         </table>
+        <p class="mat-tags">{t("Material", "材質")}: {" · ".join(mname(m) for m in format_mats(s["key"]))}</p>
         <div class="btn-row" style="margin-top:var(--gap-sm)"><a class="btn btn-ghost" href="contact.html">{t("Quote this format →", "索取此類報價 →")}</a></div>
       </div>
     </article>"""
@@ -677,16 +778,24 @@ def page_products():
 
 
 def page_showcase():
-    fbtns = f'<button class="filter" data-filter="all" aria-pressed="true">{t("All samples", "全部樣本")}</button>'
+    fbtns = f'<button class="filter" type="button" data-kind="all" aria-pressed="true">{t("All samples", "全部樣本")}</button>'
     fbtns += "".join(
-        f'<button class="filter" data-filter="{s["key"]}" aria-pressed="false">{sname(s)}</button>'
-        for s in SERIES)
+        f'<button class="filter" type="button" data-kind="{k["key"]}" aria-pressed="false">{kname(k)}</button>'
+        for k in KINDS)
+    unit_of = (lambda n: ("item" if n == 1 else "items")) if LANG == "en" else (lambda n: "件")
+    mbtns = ""
+    for k in KINDS:
+        for m, n in kind_material_counts(k["key"]).items():
+            mbtns += (f'<button class="filter" type="button" data-kind="{k["key"]}" data-mat="{m}" '
+                      f'aria-pressed="false" hidden>{mname(m)} <span class="n">{n} {unit_of(n)}</span></button>')
     shots = ""
     for s in SERIES:
         for n in range(1, len(MAN[s["key"]]) + 1):
             cap = f'{sname(s)} {t("sample", "樣本")} {n:02d}'
+            mats = " ".join(format_mats(s["key"]))
             shots += f"""
-      <figure class="shot" data-series="{s['key']}" data-full="{img(s['key'], n)}"
+      <figure class="shot" data-series="{s['key']}" data-kind="{KIND_OF[s['key']]}" data-mats="{mats}"
+              data-full="{img(s['key'], n)}"
               data-caption="{cap}" tabindex="0" role="button" aria-label="{cap}">
         <img src="{img(s['key'], n, True)}" alt="{cap}" loading="lazy" width="{dim(s['key'], n, True)[0]}" height="{dim(s['key'], n, True)[1]}">
         <figcaption>{sname(s)}</figcaption>
@@ -712,7 +821,9 @@ def page_showcase():
 
 <section class="section" style="padding-top:var(--gap-xl)">
   <div class="container">
-    <div class="filters">{fbtns}</div>
+    <div class="filters filters-kind" role="group" aria-label="{t('Kind', '種類')}">{fbtns}</div>
+    <div class="filters filters-mat" role="group" aria-label="{t('Material', '材質')}" hidden>{mbtns}</div>
+    <p class="filter-status" aria-live="polite" data-fmt="{t('Showing %d items', '顯示 %d 件')}">{t(f"Showing {total} items", f"顯示 {total} 件")}</p>
     <div class="gallery">{shots}
     </div>
   </div>
