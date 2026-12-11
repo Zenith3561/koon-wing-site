@@ -149,19 +149,155 @@ SERIES = [
                  build="鑄造亞加力磚 · 內嵌全彩印刷 · 拋光邊",
                  options="六角、圓形或方形 · 單件或成套 · 可配同款襟章與匙扣",
                  tags=["亞加力", "內嵌印刷", "成套"])),
-    dict(key="flask", group="bar",
-         en=dict(name="Insulated Flasks & Drinkware",
-                 blurb="Double-wall stainless drinkware in a matte finish. The higher-ticket item in "
-                       "most corporate gift sets, and the one people actually keep using.",
-                 build="Stainless steel · double-wall vacuum construction · powder-coat or matte finish",
-                 options="Laser engraving or full-wrap print · capacity options · rigid gift box",
-                 tags=["Stainless", "Vacuum", "Matte"]),
-         zh=dict(name="保溫瓶及飲品器具",
-                 blurb="雙層不鏽鋼飲品器具，啞面處理。屬企業禮盒中單價較高的一件，"
-                       "亦是最多人真正持續使用的一件。",
-                 build="不鏽鋼 · 雙層真空結構 · 粉末塗層或啞面處理",
-                 options="鐳射刻字或全身印刷 · 多種容量 · 硬盒包裝",
-                 tags=["不鏽鋼", "真空", "啞面"])),
+    dict(key="pet-tag", group="badges",
+         en=dict(name="Pet Tags",
+                 blurb="Identity tags for pets in paw, bone and custom shapes, in metal and enamel finishes. "
+                       "Suited to pet brands, shelters and retail gift programmes.",
+                 build="Metal or enamel body · printed or enamelled face · split ring attachment",
+                 options="Custom shape and artwork · engraved or printed details · individual boxing",
+                 tags=["Pet", "Enamel", "Custom shape"]),
+         zh=dict(name="寵物牌",
+                 blurb="寵物身份牌，款式包括爪印、骨頭及多種訂製形狀，表面可為金屬或琺瑯，適合寵物品牌、動物福利機構及零售禮品計劃。",
+                 build="金屬或琺瑯牌身 · 印刷或琺瑯面 · 圈扣連接",
+                 options="可訂製形狀及圖稿 · 刻字或印刷細節 · 獨立盒裝",
+                 tags=["寵物", "琺瑯", "訂製形狀"])),
+    dict(key="enamel-keychain", group="badges",
+         en=dict(name="Enamel Keychains",
+                 blurb="Enamel charms on metal key rings, in playful and graphic designs. A compact format for "
+                       "event giveaways, brand collectables and everyday carry.",
+                 build="Zinc alloy or brass body · soft or hard enamel · nickel or gold-tone plating",
+                 options="Custom artwork and colourway · split ring or clasp · individual boxing or card backer",
+                 tags=["Enamel", "Metal", "Custom"]),
+         zh=dict(name="琺瑯匙扣",
+                 blurb="金屬匙扣配琺瑯吊飾，設計以趣味及圖像為主，適合活動贈品、品牌收藏品及日常使用。",
+                 build="鋅合金或黃銅主體 · 軟／硬琺瑯 · 鎳色或金色電鍍",
+                 options="可訂製圖稿及配色 · 圈扣或龍蝦扣 · 獨立盒裝或印刷卡紙",
+                 tags=["琺瑯", "金屬", "訂製"])),
+    dict(key="rubber-keychain", group="badges",
+         en=dict(name="Rubber Keychains",
+                 blurb="Soft rubber and PVC charms with a flexible, tactile finish. Suited to youth programmes, "
+                       "sports and seasonal merchandise where a light, durable piece is needed.",
+                 build="Soft rubber or PVC body · printed or moulded design · metal split ring",
+                 options="Custom mould or printed design · colour matching · bulk or individually bagged",
+                 tags=["Rubber", "PVC", "Soft-touch"]),
+         zh=dict(name="膠質匙扣",
+                 blurb="柔軟的膠質及 PVC 吊飾，觸感有彈性，適合青少年活動、體育及季節性周邊，需要輕盈耐用的產品時之選。",
+                 build="軟膠或 PVC 主體 · 印刷或模製圖案 · 金屬圈扣",
+                 options="可訂製模具或印刷圖案 · 配色 · 散裝或逐件膠袋包裝",
+                 tags=["膠質", "PVC", "柔軟"])),
+    dict(key="wristband", group="badges",
+         en=dict(name="Silicone Wristbands",
+                 blurb="Silicone wristbands for events, campaigns and membership programmes, with a debossed or printed message.",
+                 build="Silicone band · debossed or printed message",
+                 options="Custom colour and message · adult or youth sizes · bulk or individually bagged",
+                 tags=["Silicone", "Debossed", "Event"]),
+         zh=dict(name="矽膠手帶",
+                 blurb="矽膠手帶，適用於活動、宣傳及會員計劃，可壓印或印刷訊息。",
+                 build="矽膠手帶 · 壓印或印刷訊息",
+                 options="可訂製顏色及訊息 · 成人或兒童尺碼 · 散裝或逐件包裝",
+                 tags=["矽膠", "壓印", "活動"])),
+    dict(key="fridge-magnet", group="badges",
+         en=dict(name="Fridge Magnets",
+                 blurb="Printed or enamelled magnets for retail, souvenir and promotional programmes. Low-cost and easy to distribute in volume.",
+                 build="Printed or enamel face · magnetic backing",
+                 options="Custom shape and artwork · individual sleeve or display card",
+                 tags=["Magnet", "Printed", "Souvenir"]),
+         zh=dict(name="雪櫃磁貼",
+                 blurb="印刷或琺瑯磁貼，適用於零售、紀念品及推廣計劃，成本低廉，便於大量派發。",
+                 build="印刷或琺瑯面 · 磁性底",
+                 options="可訂製形狀及圖稿 · 獨立紙套或展示卡",
+                 tags=["磁貼", "印刷", "紀念品"])),
+    dict(key="cufflinks", group="desk",
+         en=dict(name="Cufflinks",
+                 blurb="Metal cufflinks in round, square and hex profiles, with enamel or polished finishes. A formal "
+                       "accessory for executive gifting and long-service awards.",
+                 build="Brass or stainless steel body · enamel or polished face · butterfly or swivel back",
+                 options="Custom monogram or logo · plated finish options · velvet presentation box",
+                 tags=["Brass", "Enamel", "Boxed"]),
+         zh=dict(name="袖扣",
+                 blurb="金屬袖扣，形狀有圓形、方形及六角形，表面為琺瑯或拋光處理，是高層贈禮及長期服務獎項的正裝配飾。",
+                 build="黃銅或不鏽鋼主體 · 琺瑯或拋光面 · 蝴蝶扣或旋轉扣",
+                 options="可訂製字母或標誌 · 多種電鍍表面 · 絨面禮盒",
+                 tags=["黃銅", "琺瑯", "盒裝"])),
+    dict(key="trophy", group="desk",
+         en=dict(name="Trophies",
+                 blurb="Cup-form trophies for awards, long-service recognition and competitions, in polished or plated metal.",
+                 build="Metal body · polished or plated finish · wood or acrylic base",
+                 options="Engraved plate or printed label · custom height and finish · presentation box",
+                 tags=["Metal", "Engraved", "Award"]),
+         zh=dict(name="獎座",
+                 blurb="杯形獎座，適用於頒獎、長期服務表揚及比賽，表面為拋光或電鍍金屬處理。",
+                 build="金屬主體 · 拋光或電鍍表面 · 木或亞加力底座",
+                 options="刻字銘牌或印刷標籤 · 可訂製高度及表面處理 · 展示盒",
+                 tags=["金屬", "刻字", "獎項"])),
+    dict(key="glasses-case", group="desk",
+         en=dict(name="Glasses Cases",
+                 blurb="Protective cases for spectacles in PU leather, wool felt or aluminium. A practical gift with "
+                       "room for the brand on the outer surface.",
+                 build="PU leather, wool felt or aluminium shell · soft lining",
+                 options="Debossed, embossed or engraved branding · colour options · individual boxing",
+                 tags=["PU leather", "Wool felt", "Aluminium"]),
+         zh=dict(name="眼鏡盒",
+                 blurb="眼鏡保護盒，材質有 PU 皮革、羊毛氈及鋁合金，外層可承載品牌標識，兼具實用與禮品價值。",
+                 build="PU 皮革、羊毛氈或鋁合金外殼 · 柔軟內襯",
+                 options="壓印、凸印或刻字品牌標識 · 多種顏色 · 獨立盒裝",
+                 tags=["PU 皮革", "羊毛氈", "鋁合金"])),
+    dict(key="card-holder", group="desk",
+         en=dict(name="Card Holders",
+                 blurb="Slim card holders in leather or stainless steel, for passports, name cards and travel use. A quiet everyday accessory.",
+                 build="Leather or stainless steel body · card slots · optional lining",
+                 options="Debossed or engraved branding · colour options · gift box or pouch",
+                 tags=["Leather", "Stainless", "Slim"]),
+         zh=dict(name="卡片套",
+                 blurb="輕薄卡片套，材質有皮革及不鏽鋼，適用於護照、名片及旅行用途，是日常隨身的低調配件。",
+                 build="皮革或不鏽鋼主體 · 卡位設計 · 可選內襯",
+                 options="壓印或刻字品牌標識 · 多種顏色 · 禮盒或布袋包裝",
+                 tags=["皮革", "不鏽鋼", "輕薄"])),
+    dict(key="luggage-tag", group="desk",
+         en=dict(name="Luggage Tags",
+                 blurb="Luggage tags in leather or metal, with space for name and contact details. Suited to travel "
+                       "programmes, hotel gifting and tour-group merchandise.",
+                 build="Leather or metal body · steel loop or strap · name panel",
+                 options="Debossed, engraved or printed branding · colour options · individual pouch",
+                 tags=["Leather", "Metal", "Travel"]),
+         zh=dict(name="行李牌",
+                 blurb="行李牌，材質有皮革及金屬，附姓名及聯絡資料位置，適合旅遊計劃、酒店贈禮及旅行團周邊。",
+                 build="皮革或金屬牌身 · 鋼環或皮帶 · 姓名資料位",
+                 options="壓印、刻字或印刷品牌標識 · 多種顏色 · 獨立布袋",
+                 tags=["皮革", "金屬", "旅遊"])),
+    dict(key="perfume", group="desk",
+         en=dict(name="Perfume Bottles",
+                 blurb="Glass perfume bottles with a metal or enamel cap, for fragrance brands and gift programmes.",
+                 build="Glass bottle · metal or enamel cap",
+                 options="Custom label or cap finish · gift box",
+                 tags=["Glass", "Metal cap", "Fragrance"]),
+         zh=dict(name="香水瓶",
+                 blurb="玻璃香水瓶，配金屬或琺瑯瓶蓋，適合香氛品牌及禮品計劃。",
+                 build="玻璃瓶身 · 金屬或琺瑯瓶蓋",
+                 options="可訂製標籤或瓶蓋表面 · 禮盒",
+                 tags=["玻璃", "金屬瓶蓋", "香氛"])),
+    dict(key="tumbler", group="bar",
+         en=dict(name="Insulated Tumblers",
+                 blurb="Double-wall insulated tumblers for daily carry and corporate gift sets. The design is applied to the body, so the piece stays practical as well as decorative.",
+                 build="Stainless steel · double-wall insulated body",
+                 options="Printed or engraved design · capacity options · gift box",
+                 tags=["Stainless", "Insulated", "Printed"]),
+         zh=dict(name="保溫杯",
+                 blurb="雙層保溫杯，適合日常攜帶及企業禮盒。圖案施於杯身，兼具實用與裝飾效果。",
+                 build="不鏽鋼 · 雙層保溫杯身",
+                 options="印刷或刻字圖案 · 多種容量 · 禮盒包裝",
+                 tags=["不鏽鋼", "保溫", "印刷"])),
+    dict(key="coaster-cork", group="bar",
+         en=dict(name="Cork Coasters",
+                 blurb="Cork-based coasters with a printed face. A natural-feel option for bars, cafés and gift sets.",
+                 build="Cork base · printed top layer",
+                 options="Custom artwork · round or square · sets available",
+                 tags=["Cork", "Printed", "Set"]),
+         zh=dict(name="軟木杯墊",
+                 blurb="以軟木製成的杯墊，面層可印刷，質感自然，適合酒吧、咖啡店及禮盒。",
+                 build="軟木底 · 印刷面層",
+                 options="可訂製圖稿 · 圓形或方形 · 可配成套",
+                 tags=["軟木", "印刷", "成套"])),
 ]
 BY_KEY = {s["key"]: s for s in SERIES}
 
@@ -171,25 +307,24 @@ def sname(s):
 
 
 GROUPS = [
-    dict(key="badges", hero=("lapel-pin", 2), members=["lapel-pin", "keychain"],
+    dict(key="badges", hero=("pet-tag", 1), members=["lapel-pin", "keychain", "pet-tag", "enamel-keychain", "rubber-keychain", "wristband", "fridge-magnet"],
          en=dict(name="Badges, Pins & Keychains",
-                 desc="Small-format identity pieces — enamel pins, acrylic charms and everything a "
+                 desc="Small-format identity pieces: enamel pins, acrylic charms, pet tags, rubber keychains and everything a "
                       "brand hands out in volume."),
-         zh=dict(name="襟章 · 匙扣",
-                 desc="小型的品牌識別產品——琺瑯襟章、亞加力吊飾，以及一切需要大量派發的物件。")),
-    dict(key="desk", hero=("pen", 4), members=["tie-clip", "pen", "bookmark"],
-         en=dict(name="Desk & Personal",
-                 desc="Pens, tie clips and bookmarks: considered objects for executive gifting, awards "
-                      "and long-service recognition."),
-         zh=dict(name="桌上 · 個人配飾",
-                 desc="原子筆、領帶夾與書籤：適合高層贈禮、獎項及長期服務表揚的精緻物件。")),
-    dict(key="bar", hero=("coaster-enamel", 5),
-         members=["bottle-opener", "coaster-metal", "coaster-enamel", "coaster-acrylic", "flask"],
+         zh=dict(name="襟章 · 匙扣 · 吊牌",
+                 desc="小型的品牌識別產品：琺瑯襟章、亞加力吊飾、寵物牌、膠質匙扣，以及一切需要大量派發的物件。")),
+    dict(key="desk", hero=("pen", 1), members=["tie-clip", "pen", "bookmark", "cufflinks", "trophy", "glasses-case", "card-holder", "luggage-tag", "perfume"],
+         en=dict(name="Desk, Personal & Travel",
+                 desc="Pens, tie clips, cufflinks, bookmarks and travel accessories: considered objects for executive gifting, "
+                      "awards and long-service recognition."),
+         zh=dict(name="桌上 · 個人 · 旅行配飾",
+                 desc="原子筆、領帶夾、袖扣、書籤及旅行配件：適合高層贈禮、獎項及長期服務表揚的精緻物件。")),
+    dict(key="bar", hero=("coaster-enamel", 1),
+         members=["bottle-opener", "coaster-metal", "coaster-enamel", "coaster-acrylic", "coaster-cork", "tumbler"],
          en=dict(name="Barware, Coasters & Drinkware",
-                 desc="Openers, coasters and insulated drinkware for hospitality, retail and premium "
-                      "gift sets."),
+                 desc="Openers, coasters and insulated tumblers for hospitality, retail and premium gift sets."),
          zh=dict(name="酒具 · 杯墊 · 飲品器具",
-                 desc="開瓶器、杯墊與保溫器具，適用於款待業、零售及高級禮盒。")),
+                 desc="開瓶器、杯墊與保溫杯，適用於款待業、零售及高級禮盒。")),
 ]
 
 STEPS = [
@@ -395,8 +530,8 @@ def page_home():
     strip = "".join(
         f'<a href="showcase.html" class="shot" style="display:block">'
         f'<img src="{img(k, n, True)}" alt="{sname(BY_KEY[k])}" loading="lazy"></a>'
-        for k, n in [("lapel-pin", 6), ("bookmark", 4), ("coaster-acrylic", 3), ("flask", 5),
-                     ("bottle-opener", 2), ("tie-clip", 1), ("coaster-metal", 4), ("keychain", 3)])
+        for k, n in [("lapel-pin", 6), ("bookmark", 3), ("coaster-acrylic", 1), ("tumbler", 1),
+                     ("bottle-opener", 2), ("tie-clip", 2), ("cufflinks", 2), ("keychain", 2)])
 
     h1 = t('Objects people<br>actually <span>keep.</span>',
            '值得<span>保留</span><br>的禮品。')
@@ -504,7 +639,7 @@ def page_products():
         d = s[LANG]
         rows += f"""
     <article class="prow{" rev" if i % 2 else ""}" id="{s['key']}">
-      <div class="prow-media">{media}</div>
+      <div class="prow-media{' one' if n == 1 else (' two' if n == 2 else '')}">{media}</div>
       <div class="prow-body">
         <p class="eyebrow">{i + 1:02d} · {s['group'].upper()}</p>
         <h2 style="font-size:clamp(24px,2.6vw,34px)">{d['name']}</h2>
@@ -520,14 +655,14 @@ def page_products():
     </article>"""
 
     return head(t("Products · Koon Wing Product", "產品 · 冠榮製品"),
-                t("Custom enamel pins, acrylic keychains, tie clips, metal pens, bookmarks, bottle "
-                  "openers, coasters and insulated drinkware.",
-                  "訂製琺瑯襟章、亞加力匙扣、領帶夾、金屬原子筆、書籤、開瓶器、杯墊及保溫器具。"),
+                t("Custom metal and plastic gift formats: enamel pins, keychains, desk pieces, travel "
+                  "accessories, barware and drinkware.",
+                  "訂製金屬及塑膠禮品形式：琺瑯襟章、匙扣、桌上配件、旅行配件、酒具及飲品器具。"),
                 "products.html") + f"""
 <section class="pagehead">
   <div class="container">
     <p class="eyebrow">{t("Our products", "我們的產品")}</p>
-    <h1>{t("Ten formats we build most often.", "我們最常生產的十種形式。")}</h1>
+    <h1>{t("Our product formats.", "我們的產品形式。")}</h1>
     <p class="lead">{t("Each format below can be made to your artwork, your finish and your packaging. What follows is the common build for each format — the final specification is confirmed on your sample before production, and quantity is quoted per project.", "以下每一種形式，均可按您的圖稿、表面處理與包裝製作。所列為該形式的常見結構，最終規格於樣本確認階段落實；數量按項目報價。")}</p>
   </div>
 </section>
@@ -559,15 +694,15 @@ def page_showcase():
 
     total = sum(len(MAN[s["key"]]) for s in SERIES)
     return head(t("Design Samples · Koon Wing Product", "設計樣本 · 冠榮製品"),
-                t("Design samples showing materials, plating, enamel and packaging options across ten "
+                t("Design samples showing materials, plating, enamel and packaging options across our "
                   "custom gift formats.",
-                  "十種訂製禮品形式的設計樣本，展示材質、電鍍、琺瑯及包裝的選擇。"),
+                  "多種訂製禮品形式的設計樣本，展示材質、電鍍、琺瑯及包裝的選擇。"),
                 "showcase.html") + f"""
 <section class="pagehead">
   <div class="container">
     <p class="eyebrow">{t("Design samples", "設計樣本")}</p>
     <h1>{t("Finishes, materials<br>and packaging.", "表面處理、材質<br>與包裝。")}</h1>
-    <p class="lead">{t(f"{total} sample images across ten formats, produced to demonstrate what each material, plating and packaging option looks like in the hand.", f"共 {total} 張樣本圖片，涵蓋十種產品形式，用以展示各種材質、電鍍與包裝在實物上的效果。")}</p>
+    <p class="lead">{t(f"{total} sample images across {len(SERIES)} formats, produced to demonstrate what each material, plating and packaging option looks like in the hand.", f"共 {total} 張樣本圖片，涵蓋 {len(SERIES)} 種產品形式，用以展示各種材質、電鍍與包裝在實物上的效果。")}</p>
     <div class="notice" style="margin-top:var(--gap-lg);max-width:62ch">
       <svg viewBox="0 0 24 24" aria-hidden="true">{ICONS['info']}</svg>
       <p>{t("<strong>These are design samples, not client work.</strong> Any brand names, logos or packaging text visible in these images are illustrative only and do not represent real customers or orders.", "<strong>此為設計樣本，並非客戶個案。</strong>圖中出現的品牌名稱、標誌及包裝文字僅作示範用途，並不代表真實客戶或訂單。")}</p>
@@ -650,13 +785,13 @@ def page_about():
     <div>
       <h2 style="font-size:clamp(24px,2.8vw,34px)">{t("What we do", "我們的業務")}</h2>
       <p class="lead" style="margin-top:var(--gap-md)">{t("Koon Wing Product takes a brand's idea for a physical gift and carries it through to boxed, delivered goods. That means artwork prepared to production spec, tooling cut, a physical sample approved, production placed with the right specialist factory, and quality checked against the approved sample before shipping.", "冠榮製品把品牌對實體禮品的構想，一直做到裝盒交付為止。當中包括：按生產規格準備圖稿、開模、確認實物樣本、把生產交予合適的專門工廠，並在出貨前對照確認樣本檢查品質。")}</p>
-      <p class="lead" style="margin-top:var(--gap-md)">{t("Every job goes to the line that does it best. Die-striking and enamelling, acrylic casting and vacuum drinkware each need different tooling and different hands. We work from Macau and Hong Kong on artwork, tooling, sample approval and the pre-shipment check, then place production on the line that specialises in that exact craft — so each piece is made where it comes out best, rather than squeezed into whatever line happens to be free. Quality and delivery stay with one team, from first sketch to boxed goods.", "每件工作，交到最適合的產線。衝壓與琺瑯、亞加力鑄造、真空保溫器具，需要的機台與師傅並不相同。我們在澳門與香港負責圖稿、開模、打樣與出貨前對辦，再按您要的效果，把生產安排在專做該門手藝的產線——所以每件貨都在最合適的地方做出來，而不是硬塞進一條現成產線。品質與交期，由我們一個團隊跟到底。")}</p>
+      <p class="lead" style="margin-top:var(--gap-md)">{t("Every job goes to the line that does it best. Die-striking and enamelling, acrylic casting and insulated drinkware each need different tooling and different hands. We work from Macau and Hong Kong on artwork, tooling, sample approval and the pre-shipment check, then place production on the line that specialises in that exact craft — so each piece is made where it comes out best, rather than squeezed into whatever line happens to be free. Quality and delivery stay with one team, from first sketch to boxed goods.", "每件工作，交到最適合的產線。衝壓與琺瑯、亞加力鑄造、保溫器具，需要的機台與師傅並不相同。我們在澳門與香港負責圖稿、開模、打樣與出貨前對辦，再按您要的效果，把生產安排在專做該門手藝的產線——所以每件貨都在最合適的地方做出來，而不是硬塞進一條現成產線。品質與交期，由我們一個團隊跟到底。")}</p>
     </div>
     <div>
       <figure style="margin:0">
-        <img src="{img('bookmark', 4)}" alt="{t('Etched metal bookmark detail', '金屬蝕刻書籤細節')}"
+        <img src="{img('bookmark', 1)}" alt="{t('Etched metal bookmark detail', '金屬蝕刻書籤細節')}"
              style="border-radius:var(--radius-lg);width:100%;height:auto" loading="lazy"
-             width="{dim('bookmark', 4)[0]}" height="{dim('bookmark', 4)[1]}">
+             width="{dim('bookmark', 1)[0]}" height="{dim('bookmark', 1)[1]}">
       </figure>
       <table class="spec" style="margin-top:var(--gap-lg)"><tbody>{spec_html}</tbody></table>
     </div>
@@ -696,11 +831,11 @@ def page_partnership():
          "You supply the artwork or CAD. We prepare it to production spec, tool it, sample it and run "
          "it. You own the design and the tooling.",
          "您提供圖稿或 CAD。我們按生產規格整理、開模、打樣及量產。設計與模具歸您所有。"),
-        ("02 · ODM", "Design it with you", "共同設計開發", ("coaster-acrylic", 6),
+        ("02 · ODM", "Design it with you", "共同設計開發", ("coaster-acrylic", 1),
          "You bring a brand and a brief; we develop the object — format, materials, finish and "
          "packaging — and take it through to production.",
          "您提供品牌與需求；我們開發實物——形式、材質、表面處理與包裝——並一直做到量產。"),
-        ("03 · Private label", "Your label, our range", "自有品牌供貨", ("flask", 1),
+        ("03 · Private label", "Your label, our range", "自有品牌供貨", ("tumbler", 1),
          "Take formats we already build and carry them under your own brand and packaging for retail "
          "or continuity programmes.",
          "沿用我們既有的產品形式，換上您的品牌與包裝，供零售或長期供貨計劃使用。"),

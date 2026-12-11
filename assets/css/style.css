@@ -115,7 +115,7 @@ h3{font-size:var(--fs-h3);font-weight:600;line-height:1.3;margin:0}
 .hero .lead{margin-top:var(--gap-md)}
 .hero-figure{border-radius:var(--radius-lg);overflow:hidden;background:var(--navy-tint);
   aspect-ratio:4/3;box-shadow:0 24px 60px -34px rgba(27,58,107,.5)}
-.hero-figure img{width:100%;height:100%;object-fit:cover}
+.hero-figure img{width:100%;height:100%;object-fit:contain;background:#fff}
 .hero-meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:var(--gap-lg);
   font-family:var(--font-mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .hero-meta span{display:flex;align-items:center;gap:7px}
@@ -130,8 +130,8 @@ h3{font-size:var(--fs-h3);font-weight:600;line-height:1.3;margin:0}
 .card{border:1px solid var(--border);border-radius:var(--radius-lg);background:var(--surface);
   overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s,transform .2s}
 a.card:hover{border-color:var(--accent-line);box-shadow:0 18px 44px -30px rgba(27,58,107,.55);transform:translateY(-2px)}
-.card-media{aspect-ratio:4/3;background:var(--navy-tint);overflow:hidden}
-.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card-media{aspect-ratio:4/3;background:#fff;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:contain;transition:transform .5s}
 a.card:hover .card-media img{transform:scale(1.035)}
 .card-body{padding:var(--gap-md);display:flex;flex-direction:column;gap:8px;flex:1}
 .card-idx{font-family:var(--font-mono);font-size:12px;letter-spacing:.11em;color:var(--accent)}
@@ -172,7 +172,7 @@ a.card:hover .card-media img{transform:scale(1.035)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:var(--gap-md)}
 .shot{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--navy-tint);
   aspect-ratio:4/3;padding:0;position:relative;margin:0}
-.shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.shot img{width:100%;height:100%;object-fit:contain;background:#fff;transition:transform .5s}
 .shot:hover img{transform:scale(1.04)}
 .shot figcaption{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,rgba(11,25,48,.85));
   color:#fff;font-size:12px;padding:26px 12px 10px;text-align:left;opacity:0;transition:.2s}
@@ -200,12 +200,17 @@ a.card:hover .card-media img{transform:scale(1.035)}
 .prow{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(24px,4vw,56px);align-items:center;
   padding-block:clamp(34px,5vw,60px);border-bottom:1px solid var(--border)}
 .prow:last-child{border-bottom:0}
-@media(max-width:920px){.prow{grid-template-columns:1fr}
-  .prow-media{aspect-ratio:16/10}}
-.prow-media{display:grid;grid-template-columns:1.9fr 1fr;grid-template-rows:1fr 1fr;
-  gap:10px;aspect-ratio:15/11}
-.prow-media img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius);border:1px solid var(--border)}
+@media(max-width:920px){.prow{grid-template-columns:1fr}}
+/* each product image keeps its own aspect ratio (no fixed box, no letterbox bands);
+   first image spans both rows of the narrow column when there are 3+ images */
+.prow-media{display:grid;grid-template-columns:1.9fr 1fr;gap:10px;align-items:center}
+.prow-media img{width:100%;height:auto;object-fit:contain;background:#fff;border-radius:var(--radius);border:1px solid var(--border)}
 .prow-media img:first-child{grid-row:1/3}
+.prow-media.one{grid-template-columns:1fr}
+.prow-media.one img:first-child,.prow-media.two img:first-child{grid-row:auto}
+/* mobile: stack every image in one column; declared AFTER the base rules so it wins */
+@media(max-width:920px){.prow-media{grid-template-columns:1fr}
+  .prow-media img:first-child{grid-row:auto}}
 .prow.rev .prow-body{order:-1}
 @media(max-width:920px){.prow.rev .prow-body{order:0}}
 
@@ -281,6 +286,14 @@ html[lang^="zh"] .spec th{font-size:14.5px}
 /* ─ product row: let the description use the column width it has ─ */
 .prow-body .lead{max-width:none}
 .prow-body .btn-row{margin-top:var(--gap-md)}
+
+/* ─ typical-build row: two-column grid so a wrapped value lines up under its own column
+     (table cells wrapped with an inline label, so line 2 hung under the label) ─ */
+.prow-body .spec,.prow-body .spec tbody{display:block;width:100%}
+.prow-body .spec tr{display:grid;grid-template-columns:36% 1fr;column-gap:16px;border-bottom:1px solid var(--border)}
+.prow-body .spec th,.prow-body .spec td{border-bottom:0;padding:11px 0;text-align:left}
+/* CTA inside product rows: larger hit area and type, same colours */
+.prow-body .btn-row .btn{padding:16px 30px;font-size:16px}
 
 /* ─ enquiry form: honeypot stays in the DOM but out of sight and out of
      the tab order; a bot fills it, a person never sees it ─ */
