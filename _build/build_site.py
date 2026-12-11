@@ -284,7 +284,7 @@ def nav(page):
     return f"""<header class="topnav">
   <div class="container topnav-inner">
     <a class="brand" href="index.html" aria-label="Koon Wing Product">
-      <img src="{A()}assets/img/logo-mark.svg" alt="" width="38" height="38">
+      <img src="{A()}assets/img/logo-chain-K.svg" alt="" width="39" height="38">
       <span class="brand-txt"><span class="mark">KOON WING</span><br><span class="sub">PRODUCT</span></span>
     </a>
     <button class="navtoggle" type="button" aria-expanded="false" aria-label="{t('Menu', '選單')}">
@@ -305,7 +305,7 @@ def footer():
   <div class="container">
     <div class="footer-grid">
       <div>
-        <img class="flogo" src="{A()}assets/img/logo-lockup-light.svg" alt="Koon Wing Product" width="200" height="78">
+        <img class="flogo" src="{A()}assets/img/logo-chain-lockup-light.svg" alt="Koon Wing Product" width="200" height="78">
         <p class="about">{t("Custom metal and plastic gifts, designed and managed from Macau and Hong Kong — from first sketch to boxed delivery.", "於澳門及香港設計及管理的訂製金屬與塑膠禮品——由第一張草圖，到裝盒交付。")}</p>
       </div>
       <div>
