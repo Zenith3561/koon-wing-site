@@ -306,7 +306,7 @@ BY_KEY = {s["key"]: s for s in SERIES}
 # Layer 1 = kind. Every format sits in exactly one kind (asserted below).
 KINDS = [
     dict(key="pins", en="Badges & Pins", zh="徽章胸針",
-         members=["lapel-pin", "fridge-magnet", "wristband"]),
+         members=["lapel-pin"]),
     dict(key="keyrings", en="Keychains & Tags", zh="匙扣與吊牌",
          members=["keychain", "enamel-keychain", "rubber-keychain"]),
     dict(key="barware", en="Coasters & Barware", zh="杯墊與吧檯",
@@ -314,9 +314,9 @@ KINDS = [
     dict(key="writing", en="Writing", zh="書寫工具",
          members=["pen", "bookmark"]),
     dict(key="accessories", en="Accessories", zh="配件",
-         members=["tie-clip", "cufflinks", "glasses-case", "card-holder"]),
+         members=["tie-clip", "cufflinks", "glasses-case", "card-holder", "wristband"]),
     dict(key="packaging", en="Packaging & Gifts", zh="包裝與禮品",
-         members=["perfume", "tumbler", "trophy"]),
+         members=["perfume", "tumbler", "trophy", "fridge-magnet"]),
     dict(key="travel", en="Pet & Travel", zh="寵物與旅行",
          members=["pet-tag", "luggage-tag"]),
 ]
