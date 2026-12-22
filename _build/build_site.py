@@ -328,6 +328,7 @@ for _k in KINDS:
         KIND_OF[_m] = _k["key"]
 assert set(KIND_OF) == set(BY_KEY) and len(KIND_OF) == len(SERIES), "kinds must cover every format"
 assert set(MAN) == set(BY_KEY), "manifest and SERIES must list the same formats"
+assert all(MAN[k] for k in BY_KEY), "every format needs at least one photo (no empty product cards)"
 
 
 def kname(k):
@@ -342,9 +343,9 @@ def photo_mats(key, n):
     return MAN[key][n - 1]["mats"]
 
 
-def format_mats(key):
-    """Materials seen in this format's photographs, in whitelist order."""
-    seen = {m for e in MAN[key] for m in e["mats"]}
+def format_mats(key, limit=None):
+    """Materials seen in the first `limit` photographs of this format (all if None), in whitelist order."""
+    seen = {m for e in MAN[key][:limit] for m in e["mats"]}
     return [m for m in MATERIALS if m in seen]
 
 
@@ -358,8 +359,8 @@ def kind_material_counts(kind_key):
     return {m: counts[m] for m in MATERIALS if m in counts}
 
 
-def mat_row(key):
-    mats = format_mats(key)
+def mat_row(key, shown):
+    mats = format_mats(key, shown)
     if not mats:
         return ""
     return f'<p class="mat-tags">{t("Materials shown in the photos", "照片所見材質")}: {" · ".join(mname(m) for m in mats)}</p>'
@@ -721,7 +722,7 @@ def page_products():
             <tr><th>{t("Typical build", "常用結構")}</th><td>{d['build']}</td></tr>
           </tbody>
         </table>
-        {mat_row(s["key"])}
+        {mat_row(s["key"], len(pics))}
         <div class="btn-row" style="margin-top:var(--gap-sm)"><a class="btn btn-ghost" href="contact.html">{t("Quote this format →", "索取此類報價 →")}</a></div>
       </div>
     </article>"""
