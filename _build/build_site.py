@@ -308,44 +308,18 @@ KINDS = [
 KIND_BY = {k["key"]: k for k in KINDS}
 
 # Layer 2 = material. Whitelist: slug -> (en, zh). Do not add words without approval.
+# Only materials that are visible in the photographs are tagged (manifest "mats", per photo).
+# Metal alloy types cannot be read from a photograph, so no metal word is used until one is approved.
 MATERIALS = {
     "enamel": ("Enamel", "琺瑯"),
     "acrylic": ("Acrylic", "亞加力"),
-    "zinc-alloy": ("Zinc alloy", "鋅合金"),
-    "brass": ("Brass", "黃銅"),
-    "stainless-steel": ("Stainless steel", "不鏽鋼"),
-    "aluminium": ("Aluminium", "鋁"),
     "wood": ("Wood", "木"),
     "leather": ("Leather", "皮革"),
     "cork": ("Cork", "軟木"),
 }
-
-# format -> (primary material, secondary material or None). Primary is unique per format.
-FORMAT_MATERIALS = {
-    "keychain": ("acrylic", None),
-    "leather-keychain": ("leather", None),
-    "tag-keychain": ("stainless-steel", "wood"),
-    "lapel-pin": ("zinc-alloy", "enamel"),
-    "leather-bracelet": ("leather", "stainless-steel"),
-    "bottle-opener": ("wood", "stainless-steel"),
-    "coaster-wood": ("wood", None),
-    "coaster-leather": ("leather", None),
-    "coaster-printed": ("cork", None),
-    "pen": ("stainless-steel", "wood"),
-    "notebook-set": ("leather", "cork"),
-    "pen-holder": ("wood", "leather"),
-    "namecard-stand": ("brass", None),
-    "phone-stand": ("wood", "aluminium"),
-    "tissue-box": ("leather", "wood"),
-    "lighter": ("brass", None),
-    "tie-clip": ("stainless-steel", "enamel"),
-    "glasses-case": ("leather", None),
-    "card-holder": ("aluminium", "leather"),
-    "leather-folio": ("leather", None),
-    "luggage-tag": ("leather", "cork"),
-}
-
-assert set(MATERIALS) == {m for fm in FORMAT_MATERIALS.values() for m in fm if m}, "material whitelist must equal the materials in use"
+_USED = {m for photos in MAN.values() for e in photos for m in e["mats"]}
+assert _USED == set(MATERIALS), "material whitelist must equal the materials tagged in the manifest"
+assert all(isinstance(e["mats"], list) for photos in MAN.values() for e in photos), "every photo needs a mats list"
 
 KIND_OF = {}
 for _k in KINDS:
@@ -353,9 +327,7 @@ for _k in KINDS:
         assert _m not in KIND_OF, "format in two kinds: " + _m
         KIND_OF[_m] = _k["key"]
 assert set(KIND_OF) == set(BY_KEY) and len(KIND_OF) == len(SERIES), "kinds must cover every format"
-assert set(FORMAT_MATERIALS) == set(BY_KEY), "every format needs a material entry"
-for _key, (_pri, _sec) in FORMAT_MATERIALS.items():
-    assert _pri in MATERIALS and (_sec is None or (_sec in MATERIALS and _sec != _pri)), _key
+assert set(MAN) == set(BY_KEY), "manifest and SERIES must list the same formats"
 
 
 def kname(k):
@@ -366,18 +338,31 @@ def mname(m):
     return MATERIALS[m][0] if LANG == "en" else MATERIALS[m][1]
 
 
+def photo_mats(key, n):
+    return MAN[key][n - 1]["mats"]
+
+
 def format_mats(key):
-    pri, sec = FORMAT_MATERIALS[key]
-    return [m for m in (pri, sec) if m]
+    """Materials seen in this format's photographs, in whitelist order."""
+    seen = {m for e in MAN[key] for m in e["mats"]}
+    return [m for m in MATERIALS if m in seen]
 
 
 def kind_material_counts(kind_key):
     """material -> number of photos (in this kind) whose format carries that material."""
     counts = {}
     for key in KIND_BY[kind_key]["members"]:
-        for m in format_mats(key):
-            counts[m] = counts.get(m, 0) + len(MAN[key])
+        for e in MAN[key]:
+            for m in e["mats"]:
+                counts[m] = counts.get(m, 0) + 1
     return {m: counts[m] for m in MATERIALS if m in counts}
+
+
+def mat_row(key):
+    mats = format_mats(key)
+    if not mats:
+        return ""
+    return f'<p class="mat-tags">{t("Materials shown in the photos", "照片所見材質")}: {" · ".join(mname(m) for m in mats)}</p>'
 
 
 def sname(s):
@@ -415,7 +400,7 @@ STEPS = [
     ("02", "Design &amp; artwork", "設計與圖稿",
      "Artwork is drawn up to production spec — line weights, enamel separations, plating and "
      "engraving areas.",
-     "圖稿按生產規格繪製：線條粗幼、琺瑯分色、電鍍與刻字範圍。"),
+     "圖稿按生產規格繪製：線條粗細、琺瑯分色、電鍍與刻字範圍。"),
     ("03", "Tooling &amp; sample", "開模與打樣",
      "Tooling is cut and a physical pre-production sample is sent for your written sign-off before "
      "anything runs.",
@@ -663,7 +648,7 @@ def page_home():
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">{t("Why Koon Wing", "為何選擇冠榮")}</p>
-      <h2>{t("Small enough to answer,<br>organised enough to deliver.", "規模夠小，回應夠快；<br>流程夠穩，交付夠準。")}</h2>
+      <h2>{t("Small enough to answer,<br>organised enough to deliver.", "規模精簡，回應迅速；<br>流程穩定，交付準確。")}</h2>
     </div>
     <div class="grid-4">
       {feat("pencil", "Design done here", "設計在澳門及香港完成",
@@ -671,7 +656,7 @@ def page_home():
             "圖稿與結構設計均在澳門及香港處理，與您同一時區，中英文皆可溝通。")}
       {feat("layers", "Process-matched production", "按工藝匹配的產線",
             "Each job goes to the line that specialises in that craft — and we stay accountable for the result.",
-            "每件工作交到專做該門手藝的產線，最終成品由我們負責。")}
+            "每件工作交到專門負責該工藝的產線，最終成品由我們負責。")}
       {feat("check", "Sample before production", "先確認樣本，後生產",
             "Nothing runs until you have approved a physical pre-production sample in writing.",
             "未經您書面確認實物試產樣本，不會開始任何生產。")}
@@ -736,7 +721,7 @@ def page_products():
             <tr><th>{t("Typical build", "常用結構")}</th><td>{d['build']}</td></tr>
           </tbody>
         </table>
-        <p class="mat-tags">{t("Material (confirmed per order)", "材質（按訂單確認）")}: {" · ".join(mname(m) for m in format_mats(s["key"]))}</p>
+        {mat_row(s["key"])}
         <div class="btn-row" style="margin-top:var(--gap-sm)"><a class="btn btn-ghost" href="contact.html">{t("Quote this format →", "索取此類報價 →")}</a></div>
       </div>
     </article>"""
@@ -778,7 +763,7 @@ def page_showcase():
     for s in SERIES:
         for n in range(1, len(MAN[s["key"]]) + 1):
             cap = f'{sname(s)} {t("sample", "樣本")} {n:02d}'
-            mats = " ".join(format_mats(s["key"]))
+            mats = " ".join(photo_mats(s["key"], n))
             shots += f"""
       <figure class="shot" data-series="{s['key']}" data-kind="{KIND_OF[s['key']]}" data-mats="{mats}"
               data-full="{img(s['key'], n)}"
@@ -800,7 +785,7 @@ def page_showcase():
     <p class="lead">{t(f"{total} photographs across {len(SERIES)} formats, showing what each material, finish and packaging option looks like in the hand.", f"共 {total} 張照片，涵蓋 {len(SERIES)} 種產品形式，用以展示各種材質、表面處理與包裝在實物上的效果。")}</p>
     <div class="notice" style="margin-top:var(--gap-lg);max-width:62ch">
       <svg viewBox="0 0 24 24" aria-hidden="true">{ICONS['info']}</svg>
-      <p>{t("<strong>These are product photographs and design samples.</strong> They do not describe any client project or order.", "<strong>此為產品照片及設計樣本。</strong>內容並不代表任何客戶項目或訂單。")}</p>
+      <p>{t("<strong>These are product photographs and design samples.</strong> They are not presented as a list of client projects or orders.", "<strong>此為產品照片及設計樣本。</strong>本頁並非客戶項目或訂單的列表。")}</p>
     </div>
   </div>
 </section>
@@ -833,15 +818,15 @@ def page_about():
     faq = [
         ("“Who is responsible for production and quality?”", "「生產與品質由誰負責？」",
          "Us, end to end. The specification, the approved sample and the item-by-item pre-shipment check all sit with one team in Macau and Hong Kong; production is placed on the line that specialises in that craft, and the finished goods are our responsibility.",
-         "我們。規格、確認樣本、出貨前逐項對辦，全部在我們手上——生產則按工藝交到專做該門手藝的產線，成品責任由我們承擔。"),
+         "我們。規格、確認樣本、出貨前逐項對辦，全部在我們手上——生產則按工藝交到專門負責該工藝的產線，成品責任由我們承擔。"),
         ("“What is the minimum order?”", "「最低訂購量是多少？」",
          "It depends entirely on the format and the tooling involved. Tell us the quantity you actually "
          "want and we will tell you honestly whether it is workable.",
          "視乎產品形式及是否需要開模。請告知您實際想要的數量，我們會坦白說明是否可行。"),
         ("“Are those your clients in the photos?”", "「相片中的是你們的客戶嗎？」",
-         "No. The photographs on this site show products and design samples; they do not describe any client project "
-         "or order. We will not claim work we have not done.",
-         "不是。本網站的照片展示的是產品及設計樣本，並不代表任何客戶項目或訂單。我們不會把沒有做過的工作說成做過。"),
+         "The photographs on this site show products and design samples. They are not presented as a list of "
+         "client projects or orders, and we will not claim work we have not done.",
+         "本網站的照片展示的是產品及設計樣本，並非客戶項目或訂單的列表。我們不會把沒有做過的工作說成做過。"),
     ]
     faq_html = "".join(
         f'<div class="feat"><h3>{t(en_h, zh_h)}</h3>'
@@ -882,7 +867,7 @@ def page_about():
     <div>
       <h2 style="font-size:clamp(24px,2.8vw,34px)">{t("What we do", "我們的業務")}</h2>
       <p class="lead" style="margin-top:var(--gap-md)">{t("Koon Wing Product takes a brand's idea for a physical gift and carries it through to boxed, delivered goods. That means artwork prepared to production spec, tooling cut, a physical sample approved, production placed with the right specialist factory, and quality checked against the approved sample before shipping.", "冠榮製品把品牌對實體禮品的構想，一直做到裝盒交付為止。當中包括：按生產規格準備圖稿、開模、確認實物樣本、把生產交予合適的專門工廠，並在出貨前對照確認樣本檢查品質。")}</p>
-      <p class="lead" style="margin-top:var(--gap-md)">{t("Every job goes to the line that does it best. Die-striking and enamelling, acrylic casting and insulated drinkware each need different tooling and different hands. We work from Macau and Hong Kong on artwork, tooling, sample approval and the pre-shipment check, then place production on the line that specialises in that exact craft — so each piece is made where it comes out best, rather than squeezed into whatever line happens to be free. Quality and delivery stay with one team, from first sketch to boxed goods.", "每件工作，交到最適合的產線。衝壓與琺瑯、亞加力鑄造、保溫器具，需要的機台與師傅並不相同。我們在澳門與香港負責圖稿、開模、打樣與出貨前對辦，再按您要的效果，把生產安排在專做該門手藝的產線——所以每件貨都在最合適的地方製作，而不是勉強安排在剛好有空的產線。品質與交期，由同一個團隊由始至終負責。")}</p>
+      <p class="lead" style="margin-top:var(--gap-md)">{t("Every job goes to the line that does it best. Die-striking and enamelling, acrylic casting and insulated drinkware each need different tooling and different hands. We work from Macau and Hong Kong on artwork, tooling, sample approval and the pre-shipment check, then place production on the line that specialises in that exact craft — so each piece is made where it comes out best, rather than squeezed into whatever line happens to be free. Quality and delivery stay with one team, from first sketch to boxed goods.", "每件工作，交到最適合的產線。衝壓與琺瑯、亞加力鑄造、保溫器具，需要的機台與師傅並不相同。我們在澳門與香港負責圖稿、開模、打樣與出貨前對辦，再按您要的效果，把生產安排在專門負責該工藝的產線——所以每件貨都在最合適的地方製作，而不是勉強安排在剛好有空的產線。品質與交期，由同一個團隊由始至終負責。")}</p>
     </div>
     <div>
       <figure style="margin:0">
