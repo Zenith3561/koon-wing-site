@@ -30,7 +30,7 @@ not an English page with Chinese headings.
 site/
 ├── index.html          Home            (English)
 ├── products.html       21 product formats, one row each
-├── showcase.html       84 photographs, filter + lightbox
+├── showcase.html       82 photographs, filter + lightbox
 ├── about.html          Who we are / how we work
 ├── partnership.html    OEM / ODM / private label
 ├── contact.html        Enquiry form + direct details
@@ -39,7 +39,7 @@ site/
 │   ├── css/style.css   All styling; design tokens at the top of the file
 │   ├── js/main.js      Mobile nav, gallery filter, lightbox
 │   ├── img/            Logo (SVG) + favicon
-│   ├── products/       84 photos × 2 sizes, WebP
+│   ├── products/       82 photos × 2 sizes, WebP
 │   └── manifest.json   Photo index used by the generator
 └── _build/build_site.py  Page generator — every string as an (en, zh) pair
 ```
@@ -132,7 +132,8 @@ No claim appears on this site that has not been verified:
 - No country count, client count or design count.
 - No claim to own a factory — the about page states plainly that production is placed
   with partner manufacturers.
-- Every product photograph is labelled as a design sample. Brand names visible inside the
-  images (AETHEL, AURELIUS, SILVERSTONE, BARLEY & BRASS, AETHER, ARTIST SERIES) are
-  AI-generated and fictional; the showcase page says so explicitly, and the about page
-  answers the question directly.
+- The photographs are the client-supplied product set (Web_Ready). The site describes them as product
+  photographs and design samples; it does not describe them as client work, and does not claim they were
+  produced in a factory of ours. Some items carry the engraved text "KOON WING PRODUCTION".
+  The earlier statement that the brand names in the images were AI-generated is withdrawn.
+  The replacement wording is pending Merrick's decision (see `PENDING` in `_build/build_site.py`).

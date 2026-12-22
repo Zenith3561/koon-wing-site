@@ -79,7 +79,7 @@ SERIES = [
                  options="Butterfly clutch, magnetic back, rubber back or safety pin · individual boxing · custom shape",
                  tags=["Enamel", "Plated", "Pair"]),
          zh=dict(name="琺瑯襟章",
-                 blurb="彩色琺瑯配金色邊緣的襟章，圖中為一對蝴蝶造型。體積小、方便贈送，別在外套上一眼就認得出。",
+                 blurb="彩色琺瑯配金色邊緣的襟章，圖中為一對蝴蝶造型。體積小、方便贈送，別在外套上辨識度高。",
                  build="金屬底材 · 彩色琺瑯填色 · 金色電鍍邊緣",
                  options="蝴蝶扣、磁扣、膠扣或安全針 · 獨立盒裝 · 可訂製形狀",
                  tags=["琺瑯", "電鍍", "成對"])),
@@ -317,12 +317,8 @@ MATERIALS = {
     "aluminium": ("Aluminium", "鋁"),
     "wood": ("Wood", "木"),
     "leather": ("Leather", "皮革"),
-    "silicone": ("Silicone", "矽膠"),
     "cork": ("Cork", "軟木"),
-    "glass": ("Glass", "玻璃"),
-    "tin": ("Tin", "鐵罐"),
 }
-assert len(MATERIALS) == 12, "material whitelist must have exactly 12 entries"
 
 # format -> (primary material, secondary material or None). Primary is unique per format.
 FORMAT_MATERIALS = {
@@ -348,6 +344,8 @@ FORMAT_MATERIALS = {
     "leather-folio": ("leather", None),
     "luggage-tag": ("leather", "cork"),
 }
+
+assert set(MATERIALS) == {m for fm in FORMAT_MATERIALS.values() for m in fm if m}, "material whitelist must equal the materials in use"
 
 KIND_OF = {}
 for _k in KINDS:
@@ -428,7 +426,7 @@ STEPS = [
      "一切以確認樣本為準。貨品出廠前須逐項對辦檢查。"),
     ("05", "Packing &amp; delivery", "包裝與交付",
      "Boxed, cartoned and shipped to Macau, Hong Kong or direct to your market, with the "
-     "side needs.",
+     "documents you need.",
      "裝盒、裝箱，運抵澳門、香港或直送目的地市場，並備齊您所需的文件。"),
 ]
 
@@ -592,6 +590,8 @@ def steps_html():
         for n, en_h, zh_h, en_p, zh_p in STEPS)
 
 
+# PENDING (待 Merrick 決定): the showcase notice and the About FAQ answer below were reworded to match the new
+# client-supplied photos (the old text said the brand names in the images were AI-fictional, which no longer holds).
 # ── pages ──────────────────────────────────────────────────────────────────
 def page_home():
     cards = ""
@@ -736,7 +736,7 @@ def page_products():
             <tr><th>{t("Typical build", "常用結構")}</th><td>{d['build']}</td></tr>
           </tbody>
         </table>
-        <p class="mat-tags">{t("Material", "材質")}: {" · ".join(mname(m) for m in format_mats(s["key"]))}</p>
+        <p class="mat-tags">{t("Material (confirmed per order)", "材質（按訂單確認）")}: {" · ".join(mname(m) for m in format_mats(s["key"]))}</p>
         <div class="btn-row" style="margin-top:var(--gap-sm)"><a class="btn btn-ghost" href="contact.html">{t("Quote this format →", "索取此類報價 →")}</a></div>
       </div>
     </article>"""
@@ -800,7 +800,7 @@ def page_showcase():
     <p class="lead">{t(f"{total} photographs across {len(SERIES)} formats, showing what each material, finish and packaging option looks like in the hand.", f"共 {total} 張照片，涵蓋 {len(SERIES)} 種產品形式，用以展示各種材質、表面處理與包裝在實物上的效果。")}</p>
     <div class="notice" style="margin-top:var(--gap-lg);max-width:62ch">
       <svg viewBox="0 0 24 24" aria-hidden="true">{ICONS['info']}</svg>
-      <p>{t("<strong>These are product photographs and design samples, not client work.</strong> Any lettering visible on the items, such as engraved or printed names, is sample text only and does not represent real customers or orders.", "<strong>此為產品照片及設計樣本，並非客戶個案。</strong>圖中物品上的刻字或印刷文字（例如名稱）僅為樣本文字，並不代表真實客戶或訂單。")}</p>
+      <p>{t("<strong>These are product photographs and design samples.</strong> They do not describe any client project or order.", "<strong>此為產品照片及設計樣本。</strong>內容並不代表任何客戶項目或訂單。")}</p>
     </div>
   </div>
 </section>
@@ -839,9 +839,9 @@ def page_about():
          "want and we will tell you honestly whether it is workable.",
          "視乎產品形式及是否需要開模。請告知您實際想要的數量，我們會坦白說明是否可行。"),
         ("“Are those your clients in the photos?”", "「相片中的是你們的客戶嗎？」",
-         "No. The photographs on this site show products and design samples. Any name engraved or printed on an item "
-         "is sample text only. We will not claim work we have not done.",
-         "不是。本網站的照片展示的是產品及設計樣本，物品上的任何刻字或印刷名稱僅為樣本文字。我們不會把沒有做過的工作說成做過。"),
+         "No. The photographs on this site show products and design samples; they do not describe any client project "
+         "or order. We will not claim work we have not done.",
+         "不是。本網站的照片展示的是產品及設計樣本，並不代表任何客戶項目或訂單。我們不會把沒有做過的工作說成做過。"),
     ]
     faq_html = "".join(
         f'<div class="feat"><h3>{t(en_h, zh_h)}</h3>'
@@ -882,7 +882,7 @@ def page_about():
     <div>
       <h2 style="font-size:clamp(24px,2.8vw,34px)">{t("What we do", "我們的業務")}</h2>
       <p class="lead" style="margin-top:var(--gap-md)">{t("Koon Wing Product takes a brand's idea for a physical gift and carries it through to boxed, delivered goods. That means artwork prepared to production spec, tooling cut, a physical sample approved, production placed with the right specialist factory, and quality checked against the approved sample before shipping.", "冠榮製品把品牌對實體禮品的構想，一直做到裝盒交付為止。當中包括：按生產規格準備圖稿、開模、確認實物樣本、把生產交予合適的專門工廠，並在出貨前對照確認樣本檢查品質。")}</p>
-      <p class="lead" style="margin-top:var(--gap-md)">{t("Every job goes to the line that does it best. Die-striking and enamelling, acrylic casting and insulated drinkware each need different tooling and different hands. We work from Macau and Hong Kong on artwork, tooling, sample approval and the pre-shipment check, then place production on the line that specialises in that exact craft — so each piece is made where it comes out best, rather than squeezed into whatever line happens to be free. Quality and delivery stay with one team, from first sketch to boxed goods.", "每件工作，交到最適合的產線。衝壓與琺瑯、亞加力鑄造、保溫器具，需要的機台與師傅並不相同。我們在澳門與香港負責圖稿、開模、打樣與出貨前對辦，再按您要的效果，把生產安排在專做該門手藝的產線——所以每件貨都在最合適的地方做出來，而不是硬塞進一條現成產線。品質與交期，由我們一個團隊跟到底。")}</p>
+      <p class="lead" style="margin-top:var(--gap-md)">{t("Every job goes to the line that does it best. Die-striking and enamelling, acrylic casting and insulated drinkware each need different tooling and different hands. We work from Macau and Hong Kong on artwork, tooling, sample approval and the pre-shipment check, then place production on the line that specialises in that exact craft — so each piece is made where it comes out best, rather than squeezed into whatever line happens to be free. Quality and delivery stay with one team, from first sketch to boxed goods.", "每件工作，交到最適合的產線。衝壓與琺瑯、亞加力鑄造、保溫器具，需要的機台與師傅並不相同。我們在澳門與香港負責圖稿、開模、打樣與出貨前對辦，再按您要的效果，把生產安排在專做該門手藝的產線——所以每件貨都在最合適的地方製作，而不是勉強安排在剛好有空的產線。品質與交期，由同一個團隊由始至終負責。")}</p>
     </div>
     <div>
       <figure style="margin:0">
@@ -1006,7 +1006,7 @@ def page_partnership():
       <p class="eyebrow">{t("What you get back", "您會收到什麼")}</p>
       <h2 style="font-size:clamp(24px,2.8vw,34px)">{t("A spec, a price and a real date.", "規格、價格與實際交期。")}</h2>
       <p class="lead" style="margin-top:var(--gap-md)">{t("A written specification of the piece as we would build it, an indicative unit price at your quantity, the tooling cost if any, and a production timeline with the sampling stage shown separately — because that is the stage that usually moves.", "一份書面規格，說明我們會如何製作；按您數量計算的初步單價；如需開模則列明模具費；以及一份把打樣階段獨立列出的生產時間表——因為打樣正是最常變動的一環。")}</p>
-      <p class="lead" style="margin-top:var(--gap-md)">{t("If your quantity or deadline is not workable, we will say so at that point rather than after you have paid a deposit.", "如果您的數量或交期並不可行，我們會在這個階段直說，而不是等您付了訂金之後才講。")}</p>
+      <p class="lead" style="margin-top:var(--gap-md)">{t("If your quantity or deadline is not workable, we will say so at that point rather than after you have paid a deposit.", "如果您的數量或交期並不可行，我們會在這個階段明確告知，而不是等您付了訂金之後才說明。")}</p>
     </div>
   </div>
 </section>

@@ -394,7 +394,7 @@
       "h": 1050,
       "sw": 760,
       "sh": 570,
-      "role": "main"
+      "role": "detail"
     },
     {
       "full": "assets/products/card-holder/05.webp",
@@ -499,7 +499,7 @@
       "h": 1050,
       "sw": 760,
       "sh": 570,
-      "role": "main"
+      "role": "detail"
     }
   ],
   "pen-holder": [
@@ -566,7 +566,7 @@
       "h": 1050,
       "sw": 760,
       "sh": 570,
-      "role": "main"
+      "role": "detail"
     },
     {
       "full": "assets/products/phone-stand/04.webp",
@@ -593,7 +593,7 @@
       "h": 1050,
       "sw": 760,
       "sh": 570,
-      "role": "main"
+      "role": "detail"
     },
     {
       "full": "assets/products/phone-stand/07.webp",
@@ -631,7 +631,7 @@
       "h": 1050,
       "sw": 760,
       "sh": 570,
-      "role": "main"
+      "role": "detail"
     },
     {
       "full": "assets/products/tissue-box/04.webp",
@@ -661,15 +661,6 @@
       "sw": 570,
       "sh": 760,
       "role": "detail"
-    },
-    {
-      "full": "assets/products/lighter/03.webp",
-      "sm": "assets/products/lighter/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
-      "role": "scene"
     }
   ],
   "tie-clip": [
@@ -732,15 +723,6 @@
     {
       "full": "assets/products/luggage-tag/04.webp",
       "sm": "assets/products/luggage-tag/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
-      "role": "scene"
-    },
-    {
-      "full": "assets/products/luggage-tag/05.webp",
-      "sm": "assets/products/luggage-tag/05-sm.webp",
       "w": 1400,
       "h": 1050,
       "sw": 760,
