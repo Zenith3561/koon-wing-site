@@ -1990,68 +1990,6 @@
       "sh": 505
     }
   ],
-  "tumbler": [
-    {
-      "kind": "life",
-      "role": "main",
-      "mats": [],
-      "src": "old_life/A21_Tumbler_Bus_01.png",
-      "full": "assets/products/tumbler/01.webp",
-      "w": 1400,
-      "h": 1400,
-      "sm": "assets/products/tumbler/01-sm.webp",
-      "sw": 760,
-      "sh": 760
-    },
-    {
-      "kind": "life",
-      "role": "scene",
-      "mats": [],
-      "src": "old_life/A21_Tumbler_Bus_03.png",
-      "full": "assets/products/tumbler/02.webp",
-      "w": 1400,
-      "h": 1400,
-      "sm": "assets/products/tumbler/02-sm.webp",
-      "sw": 760,
-      "sh": 760
-    },
-    {
-      "kind": "life",
-      "role": "main",
-      "mats": [],
-      "src": "old_life/A21_Tumbler_Train_01.png",
-      "full": "assets/products/tumbler/03.webp",
-      "w": 1400,
-      "h": 1400,
-      "sm": "assets/products/tumbler/03-sm.webp",
-      "sw": 760,
-      "sh": 760
-    },
-    {
-      "kind": "life",
-      "role": "scene",
-      "mats": [],
-      "src": "old_life/A21_Tumbler_Train_02.png",
-      "full": "assets/products/tumbler/04.webp",
-      "w": 1400,
-      "h": 1400,
-      "sm": "assets/products/tumbler/04-sm.webp",
-      "sw": 760,
-      "sh": 760
-    },
-    {
-      "kind": "pack",
-      "role": "pack",
-      "mats": [],
-      "src": "old_pack/A21_Tumbler_Bus.png",
-      "full": "assets/products/tumbler/p01.webp",
-      "w": 1400,
-      "h": 930,
-      "sm": "assets/products/tumbler/p01-sm.webp",
-      "sw": 760,
-      "sh": 505
-    }
-  ],
   "photo-frame": [
     {
       "kind": "life",

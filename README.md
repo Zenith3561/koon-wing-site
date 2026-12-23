@@ -29,8 +29,8 @@ not an English page with Chinese headings.
 ```
 site/
 ├── index.html          Home            (English)
-├── products.html       28 product formats, one row each (white-background main photo where one exists)
-├── showcase.html       121 retouched lifestyle photographs, filter + lightbox
+├── products.html       27 product formats, one row each (white-background main photo where one exists)
+├── showcase.html       117 retouched lifestyle photographs, filter + lightbox
 ├── about.html          Who we are / how we work
 ├── partnership.html    OEM / ODM / private label
 ├── contact.html        Enquiry form + direct details
@@ -39,7 +39,7 @@ site/
 │   ├── css/style.css   All styling; design tokens at the top of the file
 │   ├── js/main.js      Mobile nav, gallery filter, lightbox
 │   ├── img/            Logo (SVG) + favicon
-│   ├── products/       164 photos × 2 sizes, WebP (lifestyle NN, white-background pNN, hero hNN)
+│   ├── products/       159 photos × 2 sizes, WebP (lifestyle NN, white-background pNN, hero hNN)
 │   └── manifest.json   Photo index used by the generator
 └── _build/build_site.py  Page generator — every string as an (en, zh) pair
 ```
