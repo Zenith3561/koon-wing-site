@@ -13,6 +13,26 @@ MAN = json.load(open(os.path.join(SITE, "assets", "manifest.json")))
 LANG = "en"          # flipped by the render loop at the bottom
 
 
+def lifes(key):
+    """Retouched lifestyle photographs of a format (home page, partnership, about and contact use these)."""
+    return [e for e in MAN[key] if e["kind"] == "life"]
+
+
+def packs(key):
+    """White-background packshots of a format."""
+    return [e for e in MAN[key] if e["kind"] == "pack"]
+
+
+def showcase_photos(key):
+    """Showcase page: lifestyle photographs, plus the product's own hero image where one is allowed."""
+    return [e for e in MAN[key] if e["kind"] in ("life", "hero")]
+
+
+def product_photos(key):
+    """Products page: white-background packshots first; lifestyle photographs only when no packshot exists."""
+    return (packs(key) or lifes(key))[:3]
+
+
 def t(en, zh):
     """Pick the string for the language being rendered."""
     return en if LANG == "en" else zh
@@ -29,8 +49,9 @@ def A():
 
 
 # ── product series ─────────────────────────────────────────────────────────
-# Series follow the product photographs supplied by the client (Web_Ready set).
-# Every series listed here has at least one photo in assets/manifest.json.
+# Series follow the product photographs supplied by the client: retouched "Edited" set + white-background
+# packshots (current products) and the retouched older products (pet tags, emoji keychains ...).
+# Every series listed here has at least one lifestyle photo in assets/manifest.json.
 SERIES = [
     dict(key="keychain", group="badges",
          en=dict(name="Acrylic Keychains",
@@ -287,6 +308,88 @@ SERIES = [
                  build="皮革、軟木或印刷卡紙牌身 · 鋼環或皮帶 · 姓名資料位",
                  options="壓印、刻字或印刷品牌標識 · 多種顏色 · 獨立布袋",
                  tags=["皮革", "軟木", "旅遊"])),
+    dict(key="pet-tag", group="badges",
+         en=dict(name="Pet ID Tags",
+                 blurb="Bone-shaped, paw-print and cat-shaped tags in enamel colours and brushed metal, some set with "
+                       "small stones. A compact, practical format for pet-product brands, shelters and retailers.",
+                 build="Metal tag · enamel colour fill or brushed face · optional stone setting · split ring",
+                 options="Tag shape and size · colour fill · engraved details · backing card",
+                 tags=["Metal", "Enamel", "Pets"]),
+         zh=dict(name="寵物牌",
+                 blurb="骨頭形、爪印形及貓咪造型的寵物牌，表面為琺瑯顏色或拉絲金屬，部分鑲有小水鑽。"
+                       "體積小巧實用，適合寵物用品品牌、動物之家及零售商。",
+                 build="金屬牌身 · 琺瑯填色或拉絲表面 · 可鑲水鑽 · 匙圈",
+                 options="牌形及尺寸 · 填色 · 刻字 · 底卡包裝",
+                 tags=["金屬", "琺瑯", "寵物"])),
+    dict(key="emoji-keychain", group="badges",
+         en=dict(name="Emoji Keychains",
+                 blurb="Round and shaped keychains with a glossy emoji face — tongue-out, grin, kiss, devil and angry — "
+                       "set in a metal rim.",
+                 build="Metal rim · glossy printed face · split ring",
+                 options="Face artwork · shape and size · backing card",
+                 tags=["Emoji", "Glossy", "Metal rim"]),
+         zh=dict(name="表情匙扣",
+                 blurb="圓形及造型匙扣，面層為光亮表情圖案，包括吐舌、笑臉、飛吻、惡魔及生氣款，外圍為金屬邊框。",
+                 build="金屬邊框 · 光亮印刷面層 · 匙圈",
+                 options="表情圖稿 · 形狀及尺寸 · 底卡包裝",
+                 tags=["表情", "光亮", "金屬邊"])),
+    dict(key="maple-keychain", group="badges",
+         en=dict(name="Maple Leaf Keychains",
+                 blurb="A silver-tone maple-leaf keychain with fine line detail for the leaf veins.",
+                 build="Metal body · fine line detail · split ring",
+                 options="Finish and colour fill · size · backing card",
+                 tags=["Metal", "Leaf", "Keychain"]),
+         zh=dict(name="楓葉匙扣",
+                 blurb="銀色調楓葉造型匙扣，葉脈以細線刻畫。",
+                 build="金屬主體 · 細線葉脈 · 匙圈",
+                 options="表面處理及填色 · 尺寸 · 底卡包裝",
+                 tags=["金屬", "楓葉", "匙扣"])),
+    dict(key="flipflop-keychain", group="badges",
+         en=dict(name="Flip-Flop Keychains",
+                 blurb="Small flip-flop shapes in orange, red-and-white stripe, blue stripe and pink floral, "
+                       "each on a split ring.",
+                 build="Moulded flip-flop shape · printed or coloured straps · split ring",
+                 options="Colour and pattern · size · individual packing",
+                 tags=["Flip-flop", "Colourful", "Keychain"]),
+         zh=dict(name="人字拖匙扣",
+                 blurb="細小人字拖造型，款式有橙色、紅白條紋、藍色條紋及粉紅花紋，每件配匙圈。",
+                 build="模製人字拖造型 · 印色或配色拖帶 · 匙圈",
+                 options="顏色及圖案 · 尺寸 · 獨立包裝",
+                 tags=["人字拖", "多彩", "匙扣"])),
+    dict(key="rubber-heart", group="badges",
+         en=dict(name="Soft Rubber Heart Tags",
+                 blurb="A black soft-rubber tag with raised, multi-colour hearts and a hanging hole at the top.",
+                 build="Moulded soft rubber · multi-colour raised relief · hanging hole",
+                 options="Relief artwork · colour choice · size",
+                 tags=["Soft rubber", "Relief", "Hearts"]),
+         zh=dict(name="橡膠心形掛牌",
+                 blurb="黑色軟橡膠掛牌，面上有凸起的多色心形圖案，頂部設掛孔。",
+                 build="模製軟橡膠 · 多色凸起浮雕 · 掛孔",
+                 options="浮雕圖稿 · 顏色選擇 · 尺寸",
+                 tags=["軟橡膠", "浮雕", "心形"])),
+    dict(key="tumbler", group="bar",
+         en=dict(name="Tumblers with Relief Sleeves",
+                 blurb="A lidded tumbler wrapped in a raised, multi-colour relief sleeve — here a green tumbler "
+                       "with a railway scene.",
+                 build="Tumbler body with lid · embossed relief sleeve · multi-colour fill",
+                 options="Sleeve artwork · tumbler colour · size",
+                 tags=["Tumbler", "Relief", "Drinkware"]),
+         zh=dict(name="浮雕杯套保溫杯",
+                 blurb="附蓋保溫杯，杯身包覆凸起的多色浮雕杯套，圖中為綠色杯身配鐵路場景。",
+                 build="附蓋杯身 · 浮雕杯套 · 多色填色",
+                 options="杯套圖稿 · 杯身顏色 · 容量尺寸",
+                 tags=["保溫杯", "浮雕", "飲具"])),
+    dict(key="photo-frame", group="desk",
+         en=dict(name="Relief Photo Frames",
+                 blurb="A photo frame with a raised underwater scene of fish, jellyfish and sea creatures in bright colours.",
+                 build="Moulded frame · multi-colour raised relief · photo window",
+                 options="Relief artwork · frame size · colour choice",
+                 tags=["Frame", "Relief", "Colourful"]),
+         zh=dict(name="浮雕相框",
+                 blurb="相框以凸起的水底世界為圖案，有魚、水母及各種海洋生物，色彩鮮明。",
+                 build="模製相框 · 多色凸起浮雕 · 相片窗口",
+                 options="浮雕圖稿 · 相框尺寸 · 顏色選擇",
+                 tags=["相框", "浮雕", "多彩"])),
 ]
 BY_KEY = {s["key"]: s for s in SERIES}
 
@@ -296,14 +399,16 @@ BY_KEY = {s["key"]: s for s in SERIES}
 KINDS = [
     dict(key="keyrings", en="Keychains, Pins & Bracelets", zh="匙扣、襟章及手鏈",
          members=["keychain", "leather-keychain", "tag-keychain", "lapel-pin", "leather-bracelet"]),
-    dict(key="barware", en="Coasters & Barware", zh="杯墊與吧檯",
-         members=["bottle-opener", "coaster-wood", "coaster-leather", "coaster-printed"]),
+    dict(key="novelty", en="Pet Tags & Novelty Charms", zh="寵物牌及趣味吊飾",
+         members=["pet-tag", "emoji-keychain", "maple-keychain", "flipflop-keychain", "rubber-heart"]),
+    dict(key="barware", en="Coasters, Barware & Tumblers", zh="杯墊、酒具及保溫杯",
+         members=["bottle-opener", "coaster-wood", "coaster-leather", "coaster-printed", "tumbler"]),
     dict(key="writing", en="Writing & Desk Sets", zh="書寫及桌上套裝",
          members=["pen", "notebook-set", "pen-holder", "namecard-stand"]),
     dict(key="accessories", en="Personal Accessories", zh="個人配件",
          members=["tie-clip", "glasses-case", "card-holder", "leather-folio", "lighter", "luggage-tag"]),
     dict(key="home", en="Desk & Home", zh="桌面與家居",
-         members=["phone-stand", "tissue-box"]),
+         members=["phone-stand", "tissue-box", "photo-frame"]),
 ]
 KIND_BY = {k["key"]: k for k in KINDS}
 
@@ -328,7 +433,8 @@ for _k in KINDS:
         KIND_OF[_m] = _k["key"]
 assert set(KIND_OF) == set(BY_KEY) and len(KIND_OF) == len(SERIES), "kinds must cover every format"
 assert set(MAN) == set(BY_KEY), "manifest and SERIES must list the same formats"
-assert all(MAN[k] for k in BY_KEY), "every format needs at least one photo (no empty product cards)"
+assert all(e["kind"] in ("life", "pack", "hero") for k in MAN for e in MAN[k]), "every photo needs a kind"
+assert all(lifes(k) for k in BY_KEY), "every format needs at least one lifestyle photo (no empty product cards)"
 
 
 def kname(k):
@@ -339,13 +445,9 @@ def mname(m):
     return MATERIALS[m][0] if LANG == "en" else MATERIALS[m][1]
 
 
-def photo_mats(key, n):
-    return MAN[key][n - 1]["mats"]
-
-
-def format_mats(key, limit=None):
-    """Materials seen in the first `limit` photographs of this format (all if None), in whitelist order."""
-    seen = {m for e in MAN[key][:limit] for m in e["mats"]}
+def format_mats(entries):
+    """Materials seen in the given photographs, in whitelist order."""
+    seen = {m for e in entries for m in e["mats"]}
     return [m for m in MATERIALS if m in seen]
 
 
@@ -353,14 +455,14 @@ def kind_material_counts(kind_key):
     """material -> number of photos (in this kind) whose format carries that material."""
     counts = {}
     for key in KIND_BY[kind_key]["members"]:
-        for e in MAN[key]:
+        for e in showcase_photos(key):
             for m in e["mats"]:
                 counts[m] = counts.get(m, 0) + 1
     return {m: counts[m] for m in MATERIALS if m in counts}
 
 
-def mat_row(key, shown):
-    mats = format_mats(key, shown)
+def mat_row(shown):
+    mats = format_mats(shown)
     if not mats:
         return ""
     return f'<p class="mat-tags">{t("Materials shown in the photos", "照片所見材質")}: {" · ".join(mname(m) for m in mats)}</p>'
@@ -371,26 +473,28 @@ def sname(s):
 
 
 GROUPS = [
-    dict(key="badges", hero=("keychain", 1), members=["keychain", "leather-keychain", "tag-keychain", "lapel-pin", "leather-bracelet"],
+    dict(key="badges", hero=("keychain", 1),
+         members=["keychain", "leather-keychain", "tag-keychain", "lapel-pin", "leather-bracelet", "pet-tag",
+                  "emoji-keychain", "maple-keychain", "flipflop-keychain", "rubber-heart"],
          en=dict(name="Keychains, Pins & Bracelets",
-                 desc="Small personal pieces: acrylic charms, leather straps, engraved tags, enamel pins and leather "
-                      "bracelets — formats a brand hands out in volume."),
+                 desc="Small personal pieces: acrylic charms, leather straps, engraved tags, enamel pins, leather "
+                      "bracelets and pet tags — formats a brand hands out in volume."),
          zh=dict(name="匙扣 · 襟章 · 手鏈",
-                 desc="小型個人配件：亞加力吊飾、皮革掛繩、刻字吊牌、琺瑯襟章及皮革手鏈，適合品牌大量派發。")),
+                 desc="小型個人配件：亞加力吊飾、皮革掛繩、刻字吊牌、琺瑯襟章、皮革手鏈及寵物牌，適合品牌大量派發。")),
     dict(key="desk", hero=("pen-holder", 1),
          members=["pen", "notebook-set", "pen-holder", "namecard-stand", "phone-stand", "tissue-box", "tie-clip",
-                  "glasses-case", "card-holder", "leather-folio", "lighter", "luggage-tag"],
+                  "glasses-case", "card-holder", "leather-folio", "lighter", "luggage-tag", "photo-frame"],
          en=dict(name="Desk, Personal & Travel",
                  desc="Pens, notebook sets, desk holders, glasses cases, card holders and travel accessories in "
                       "leather, wood and metal — considered objects for executive gifting."),
          zh=dict(name="桌上 · 個人 · 旅行配飾",
                  desc="原子筆、筆記本套裝、桌面收納、眼鏡盒、卡片套及旅行配件，物料包括皮革、木材及金屬，適合高層贈禮。")),
     dict(key="bar", hero=("coaster-printed", 1),
-         members=["bottle-opener", "coaster-wood", "coaster-leather", "coaster-printed"],
-         en=dict(name="Coasters & Barware",
-                 desc="Wood, leather and printed coasters, and bottle openers, for hospitality, retail and premium gift sets."),
-         zh=dict(name="杯墊 · 酒具",
-                 desc="木質、皮革及印花杯墊，以及開瓶器，適用於款待業、零售及高級禮盒。")),
+         members=["bottle-opener", "coaster-wood", "coaster-leather", "coaster-printed", "tumbler"],
+         en=dict(name="Coasters, Barware & Tumblers",
+                 desc="Wood, leather and printed coasters, bottle openers and tumblers, for hospitality, retail and premium gift sets."),
+         zh=dict(name="杯墊 · 酒具 · 保溫杯",
+                 desc="木質、皮革及印花杯墊、開瓶器及保溫杯，適用於款待業、零售及高級禮盒。")),
 ]
 
 STEPS = [
@@ -442,13 +546,13 @@ def TBC():
 
 
 def img(series, n, sm=False):
-    item = MAN[series][n - 1]
+    item = lifes(series)[n - 1]
     return A() + (item["sm"] if sm else item["full"])
 
 
 def dim(series, n, sm=False):
     """Real intrinsic size — a wrong height attribute stretches the image."""
-    item = MAN[series][n - 1]
+    item = lifes(series)[n - 1]
     return (item["sw"], item["sh"]) if sm else (item["w"], item["h"])
 
 
@@ -507,7 +611,7 @@ def footer():
     <div class="footer-grid">
       <div>
         <img class="flogo" src="{A()}assets/img/logo-chain-lockup-light.svg" alt="Koon Wing Product" width="200" height="78">
-        <p class="about">{t("Custom metal and plastic gifts, designed and managed from Macau and Hong Kong — from first sketch to boxed delivery.", "於澳門及香港設計及管理的訂製金屬與塑膠禮品——由第一張草圖，到裝盒交付。")}</p>
+        <p class="about">{t("Custom gifts, mainly metal and plastic, also finished in leather and wood. Designed and managed from Macau and Hong Kong — from first sketch to boxed delivery.", "以金屬及塑膠為主的訂製禮品，亦可配皮革、木材。於澳門及香港設計及管理——由第一張草圖，到裝盒交付。")}</p>
       </div>
       <div>
         <h4>{t("Products", "產品")}</h4>
@@ -604,24 +708,23 @@ def page_home():
     h1 = t('Objects people<br>actually <span>keep.</span>',
            '值得<span>保留</span><br>的禮品。')
 
-    return head(t("Koon Wing Product · Custom Metal &amp; Plastic Gifts, Macau",
-                  "冠榮製品 · 澳門訂製金屬及塑膠禮品"),
-                t("Macau and Hong Kong design and production house for custom metal and plastic gifts — enamel "
-                  "pins, keychains, leather and wood coasters, barware and desk pieces. Design to boxed delivery.",
-                  "澳門及香港的訂製金屬及塑膠禮品設計與生產公司——匙扣、襟章、皮革與木質杯墊、酒具及桌上文儀用品，由設計到裝盒交付。"),
+    return head(t("Koon Wing Product · Custom Gifts, Macau",
+                  "冠榮製品 · 澳門訂製禮品"),
+                t("Macau and Hong Kong house for custom gifts, mainly metal and plastic, also finished in leather and wood — pins, keychains, coasters, barware and desk pieces. Design to boxed delivery.",
+                  "澳門及香港的訂製禮品公司，以金屬及塑膠為主，亦可配皮革、木材——襟章、匙扣、杯墊、酒具及桌上文儀用品，由設計到裝盒交付。"),
                 "index.html") + f"""
 <section class="hero">
   <div class="container hero-grid">
     <div>
       <p class="eyebrow">{t("Custom gifts · Macau &amp; Hong Kong", "訂製禮品 · 澳門及香港")}</p>
       <h1>{h1}</h1>
-      <p class="lead">{t("Koon Wing Product designs and produces custom metal and plastic gifts from Macau and Hong Kong — keychains, pins, leather and wood coasters, barware and desk pieces. You bring the brand and the deadline; we handle artwork, tooling, sampling, production and packing.", "冠榮製品於澳門及香港設計及生產訂製金屬與塑膠禮品——匙扣、襟章、皮革與木質杯墊、酒具及桌上文儀用品。您提供品牌與交期，圖稿、開模、打樣、生產與包裝由我們負責。")}</p>
+      <p class="lead">{t("Koon Wing Product designs and produces custom gifts from Macau and Hong Kong, mainly in metal and plastic, also finished in leather and wood — keychains, pins, coasters, barware and desk pieces. You bring the brand and the deadline; we handle artwork, tooling, sampling, production and packing.", "冠榮製品於澳門及香港設計及生產訂製禮品，以金屬及塑膠為主，亦可配皮革、木材——匙扣、襟章、杯墊、酒具及桌上文儀用品。您提供品牌與交期，圖稿、開模、打樣、生產與包裝由我們負責。")}</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="contact.html">{t("Request a Quote", "索取報價")}</a>
         <a class="btn btn-ghost" href="showcase.html">{t("See design samples →", "查看設計樣本 →")}</a>
       </div>
       <div class="hero-meta">
-        <span>{t("Metal · Leather · Wood", "金屬 · 皮革 · 木材")}</span>
+        <span>{t("Metal · Plastic · Leather · Wood", "金屬 · 塑膠 · 皮革 · 木材")}</span>
         <span>{t("Design to delivery", "由設計到交付")}</span>
         <span>{t("Macau &amp; Hong Kong", "澳門 · 香港")}</span>
       </div>
@@ -703,11 +806,11 @@ def page_products():
         s = BY_KEY[key]
         if i == 0 or order[i - 1][0] is not k:
             rows += f'\n    <h2 class="kind-h" id="{k["key"]}">{kname(k)}</h2>'
-        n = len(MAN[s["key"]])
-        pics = [1, 2, 3] if n >= 3 else list(range(1, n + 1))
+        pics = product_photos(s["key"])
+        n = len(pics)
         media = "".join(
-            f'<img src="{img(s["key"], p, True)}" alt="{sname(s)} {p}" loading="lazy" width="{dim(s["key"], p, True)[0]}" height="{dim(s["key"], p, True)[1]}">'
-            for p in pics)
+            f'<img src="{A()}{e["sm"]}" alt="{sname(s)} {p}" loading="lazy" width="{e["sw"]}" height="{e["sh"]}">'
+            for p, e in enumerate(pics, 1))
         d = s[LANG]
         rows += f"""
     <article class="prow{" rev" if i % 2 else ""}" id="{s['key']}">
@@ -722,7 +825,7 @@ def page_products():
             <tr><th>{t("Typical build", "常用結構")}</th><td>{d['build']}</td></tr>
           </tbody>
         </table>
-        {mat_row(s["key"], len(pics))}
+        {mat_row(pics)}
         <div class="btn-row" style="margin-top:var(--gap-sm)"><a class="btn btn-ghost" href="contact.html">{t("Quote this format →", "索取此類報價 →")}</a></div>
       </div>
     </article>"""
@@ -762,18 +865,18 @@ def page_showcase():
                       f'aria-pressed="false" hidden>{mname(m)} <span class="n">{n} {unit_of(n)}</span></button>')
     shots = ""
     for s in SERIES:
-        for n in range(1, len(MAN[s["key"]]) + 1):
+        for n, e in enumerate(showcase_photos(s["key"]), 1):
             cap = f'{sname(s)} {t("sample", "樣本")} {n:02d}'
-            mats = " ".join(photo_mats(s["key"], n))
+            mats = " ".join(e["mats"])
             shots += f"""
       <figure class="shot" data-series="{s['key']}" data-kind="{KIND_OF[s['key']]}" data-mats="{mats}"
-              data-full="{img(s['key'], n)}"
+              data-full="{A()}{e['full']}"
               data-caption="{cap}" tabindex="0" role="button" aria-label="{cap}">
-        <img src="{img(s['key'], n, True)}" alt="{cap}" loading="lazy" width="{dim(s['key'], n, True)[0]}" height="{dim(s['key'], n, True)[1]}">
+        <img src="{A()}{e['sm']}" alt="{cap}" loading="lazy" width="{e['sw']}" height="{e['sh']}">
         <figcaption>{sname(s)}</figcaption>
       </figure>"""
 
-    total = sum(len(MAN[s["key"]]) for s in SERIES)
+    total = sum(len(showcase_photos(s["key"])) for s in SERIES)
     return head(t("Design Samples · Koon Wing Product", "設計樣本 · 冠榮製品"),
                 t("Product photographs and design samples showing materials, finishes and packaging options across our "
                   "custom gift formats.",
@@ -852,9 +955,8 @@ def page_about():
     spec_html = "".join(f"<tr><th>{t(a, b)}</th><td>{t(c, d)}</td></tr>" for a, b, c, d in spec)
 
     return head(t("About · Koon Wing Product", "關於我們 · 冠榮製品"),
-                t("Koon Wing Product is a Macau design and sourcing house for custom metal and "
-                  "plastic gifts.",
-                  "冠榮製品是一間位於澳門的訂製金屬及塑膠禮品設計與採購公司。"),
+                t("Koon Wing Product is a Macau design and sourcing house for custom gifts, mainly metal and plastic, also finished in leather and wood.",
+                  "冠榮製品是一間位於澳門的訂製禮品設計與採購公司，以金屬及塑膠為主，亦可配皮革、木材。"),
                 "about.html") + f"""
 <section class="pagehead">
   <div class="container">
@@ -1011,8 +1113,8 @@ def page_contact():
     direct_html = "".join(f"<tr><th>{t(a, b)}</th><td>{c}</td></tr>" for a, b, c in direct)
 
     return head(t("Contact · Koon Wing Product", "聯絡我們 · 冠榮製品"),
-                t("Request a quotation for custom metal and plastic gifts from Koon Wing Product, Macau.",
-                  "向澳門冠榮製品索取訂製金屬及塑膠禮品報價。"),
+                t("Request a quotation for custom gifts from Koon Wing Product, Macau — mainly metal and plastic, also leather and wood.",
+                  "向澳門冠榮製品索取訂製禮品報價，以金屬及塑膠為主，亦可配皮革、木材。"),
                 "contact.html") + f"""
 <section class="pagehead">
   <div class="container">

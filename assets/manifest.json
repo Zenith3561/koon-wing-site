@@ -1,953 +1,2157 @@
 {
   "keychain": [
     {
-      "full": "assets/products/keychain/01.webp",
-      "sm": "assets/products/keychain/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "acrylic"
-      ]
+      ],
+      "src": "edited/DSCF5756.JPG",
+      "full": "assets/products/keychain/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/keychain/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/keychain/02.webp",
-      "sm": "assets/products/keychain/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
       "mats": [
         "acrylic"
-      ]
+      ],
+      "src": "edited/DSCF6003.JPG",
+      "full": "assets/products/keychain/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/keychain/02-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/keychain/03.webp",
-      "sm": "assets/products/keychain/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "acrylic"
-      ]
+      ],
+      "src": "edited/DSCF5766.JPG",
+      "full": "assets/products/keychain/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/keychain/03-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "acrylic"
+      ],
+      "src": "pack/G05_DSCF5756.png",
+      "full": "assets/products/keychain/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/keychain/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "leather-keychain": [
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [
+        "leather"
+      ],
+      "src": "edited/DSCF5976.JPG",
       "full": "assets/products/leather-keychain/01.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/leather-keychain/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": [
-        "leather"
-      ]
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "detail",
+      "mats": [
+        "leather"
+      ],
+      "src": "edited/DSCF5722.JPG",
       "full": "assets/products/leather-keychain/02.webp",
-      "sm": "assets/products/leather-keychain/02-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/leather-keychain/02-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "detail",
-      "mats": [
-        "leather"
-      ]
+      "sh": 507
     },
     {
-      "full": "assets/products/leather-keychain/03.webp",
-      "sm": "assets/products/leather-keychain/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5769.JPG",
+      "full": "assets/products/leather-keychain/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/leather-keychain/03-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/leather-keychain/04.webp",
-      "sm": "assets/products/leather-keychain/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5772.JPG",
+      "full": "assets/products/leather-keychain/04.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/leather-keychain/04-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "leather"
+      ],
+      "src": "pack/G01_DSCF5722.png",
+      "full": "assets/products/leather-keychain/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/leather-keychain/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "tag-keychain": [
     {
-      "full": "assets/products/tag-keychain/01.webp",
-      "sm": "assets/products/tag-keychain/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5739.JPG",
+      "full": "assets/products/tag-keychain/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/tag-keychain/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/tag-keychain/02.webp",
-      "sm": "assets/products/tag-keychain/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "wood",
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5842.JPG",
+      "full": "assets/products/tag-keychain/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/tag-keychain/02-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/tag-keychain/03.webp",
-      "sm": "assets/products/tag-keychain/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5742.JPG",
+      "full": "assets/products/tag-keychain/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/tag-keychain/03-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "pack/G03_DSCF5739.png",
+      "full": "assets/products/tag-keychain/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/tag-keychain/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "lapel-pin": [
     {
-      "full": "assets/products/lapel-pin/01.webp",
-      "sm": "assets/products/lapel-pin/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "enamel"
-      ]
+      ],
+      "src": "edited/DSCF5871.JPG",
+      "full": "assets/products/lapel-pin/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/lapel-pin/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/lapel-pin/02.webp",
-      "sm": "assets/products/lapel-pin/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "enamel"
-      ]
+      ],
+      "src": "edited/DSCF5872.JPG",
+      "full": "assets/products/lapel-pin/02.webp",
+      "w": 1400,
+      "h": 1018,
+      "sm": "assets/products/lapel-pin/02-sm.webp",
+      "sw": 760,
+      "sh": 553
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "enamel"
+      ],
+      "src": "pack/G24_DSCF5872.png",
+      "full": "assets/products/lapel-pin/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/lapel-pin/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "bottle-opener": [
     {
-      "full": "assets/products/bottle-opener/01.webp",
-      "sm": "assets/products/bottle-opener/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5751.JPG",
+      "full": "assets/products/bottle-opener/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/bottle-opener/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/bottle-opener/02.webp",
-      "sm": "assets/products/bottle-opener/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5747.JPG",
+      "full": "assets/products/bottle-opener/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/bottle-opener/02-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "edited/DSCF5851.JPG",
       "full": "assets/products/bottle-opener/03.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/bottle-opener/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": []
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "edited/DSCF5999.JPG",
       "full": "assets/products/bottle-opener/04.webp",
-      "sm": "assets/products/bottle-opener/04-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/bottle-opener/04-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": []
+      "sh": 507
     },
     {
-      "full": "assets/products/bottle-opener/05.webp",
-      "sm": "assets/products/bottle-opener/05-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF6015.JPG",
+      "full": "assets/products/bottle-opener/05.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/bottle-opener/05-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "pack/G20_DSCF5851.png",
+      "full": "assets/products/bottle-opener/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/bottle-opener/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "pack/G44_DSCF5999.png",
+      "full": "assets/products/bottle-opener/p02.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/bottle-opener/p02-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "pack/G47_DSCF6015.png",
+      "full": "assets/products/bottle-opener/p03.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/bottle-opener/p03-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "coaster-wood": [
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [
+        "wood"
+      ],
+      "src": "edited/DSCF5816.JPG",
       "full": "assets/products/coaster-wood/01.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/coaster-wood/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": [
-        "wood"
-      ]
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "scene",
+      "mats": [
+        "wood"
+      ],
+      "src": "edited/DSCF5814.JPG",
       "full": "assets/products/coaster-wood/02.webp",
-      "sm": "assets/products/coaster-wood/02-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/coaster-wood/02-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "scene",
-      "mats": [
-        "wood"
-      ]
+      "sh": 507
     },
     {
-      "full": "assets/products/coaster-wood/03.webp",
-      "sm": "assets/products/coaster-wood/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5884.JPG",
+      "full": "assets/products/coaster-wood/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/coaster-wood/03-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/coaster-wood/04.webp",
-      "sm": "assets/products/coaster-wood/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5886.JPG",
+      "full": "assets/products/coaster-wood/04.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/coaster-wood/04-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "wood"
+      ],
+      "src": "pack/G13_DSCF5814.png",
+      "full": "assets/products/coaster-wood/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/coaster-wood/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "wood"
+      ],
+      "src": "pack/G27_DSCF5886.png",
+      "full": "assets/products/coaster-wood/p02.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/coaster-wood/p02-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "coaster-leather": [
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [
+        "leather"
+      ],
+      "src": "edited/DSCF5969.JPG",
       "full": "assets/products/coaster-leather/01.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/coaster-leather/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
+      "sh": 507
+    },
+    {
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
-    },
-    {
+      ],
+      "src": "edited/DSCF5985.JPG",
       "full": "assets/products/coaster-leather/02.webp",
-      "sm": "assets/products/coaster-leather/02-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/coaster-leather/02-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": [
-        "leather"
-      ]
+      "sh": 507
     },
     {
-      "full": "assets/products/coaster-leather/03.webp",
-      "sm": "assets/products/coaster-leather/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5986.JPG",
+      "full": "assets/products/coaster-leather/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/coaster-leather/03-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "scene",
+      "mats": [
+        "leather"
+      ],
+      "src": "edited/DSCF5974.JPG",
       "full": "assets/products/coaster-leather/04.webp",
-      "sm": "assets/products/coaster-leather/04-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/coaster-leather/04-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "scene",
-      "mats": [
-        "leather"
-      ]
+      "sh": 507
     },
     {
-      "full": "assets/products/coaster-leather/05.webp",
-      "sm": "assets/products/coaster-leather/05-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5992.JPG",
+      "full": "assets/products/coaster-leather/05.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/coaster-leather/05-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "leather"
+      ],
+      "src": "pack/G42_DSCF5985.png",
+      "full": "assets/products/coaster-leather/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/coaster-leather/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "leather"
+      ],
+      "src": "pack/G40_DSCF5974.png",
+      "full": "assets/products/coaster-leather/p02.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/coaster-leather/p02-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "coaster-printed": [
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "edited/DSCF5958.JPG",
       "full": "assets/products/coaster-printed/01.webp",
+      "w": 1400,
+      "h": 1008,
       "sm": "assets/products/coaster-printed/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": []
+      "sh": 547
     },
     {
+      "kind": "life",
+      "role": "detail",
+      "mats": [],
+      "src": "edited/DSCF5954.JPG",
       "full": "assets/products/coaster-printed/02.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/coaster-printed/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "detail",
-      "mats": []
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "detail",
+      "mats": [],
+      "src": "edited/DSCF5955.JPG",
       "full": "assets/products/coaster-printed/03.webp",
-      "sm": "assets/products/coaster-printed/03-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/coaster-printed/03-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "detail",
-      "mats": []
+      "sh": 507
     },
     {
-      "full": "assets/products/coaster-printed/04.webp",
-      "sm": "assets/products/coaster-printed/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5961.JPG",
+      "full": "assets/products/coaster-printed/04.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/coaster-printed/04-sm.webp",
+      "sw": 760,
+      "sh": 507
     }
   ],
   "glasses-case": [
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "edited/DSCF5778.JPG",
       "full": "assets/products/glasses-case/01.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/glasses-case/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": []
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "edited/DSCF5817.JPG",
       "full": "assets/products/glasses-case/02.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/glasses-case/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": []
+      "sh": 507
     },
     {
-      "full": "assets/products/glasses-case/03.webp",
-      "sm": "assets/products/glasses-case/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5818.JPG",
+      "full": "assets/products/glasses-case/03.webp",
+      "w": 1400,
+      "h": 858,
+      "sm": "assets/products/glasses-case/03-sm.webp",
+      "sw": 760,
+      "sh": 466
     },
     {
-      "full": "assets/products/glasses-case/04.webp",
-      "sm": "assets/products/glasses-case/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5789.JPG",
+      "full": "assets/products/glasses-case/04.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/glasses-case/04-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/glasses-case/05.webp",
-      "sm": "assets/products/glasses-case/05-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5868.JPG",
+      "full": "assets/products/glasses-case/05.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/glasses-case/05-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/glasses-case/06.webp",
-      "sm": "assets/products/glasses-case/06-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5920.JPG",
+      "full": "assets/products/glasses-case/06.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/glasses-case/06-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/glasses-case/07.webp",
-      "sm": "assets/products/glasses-case/07-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5936.JPG",
+      "full": "assets/products/glasses-case/07.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/glasses-case/07-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "pack/G08_DSCF5778.png",
+      "full": "assets/products/glasses-case/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/glasses-case/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "leather"
+      ],
+      "src": "pack/G09_DSCF5789.png",
+      "full": "assets/products/glasses-case/p02.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/glasses-case/p02-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "leather"
+      ],
+      "src": "pack/G23_DSCF5868.png",
+      "full": "assets/products/glasses-case/p03.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/glasses-case/p03-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "card-holder": [
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "edited/DSCF5794.JPG",
       "full": "assets/products/card-holder/01.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/card-holder/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": []
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "detail",
+      "mats": [],
+      "src": "edited/DSCF5796.JPG",
       "full": "assets/products/card-holder/02.webp",
-      "sm": "assets/products/card-holder/02-sm.webp",
-      "w": 1050,
+      "w": 933,
       "h": 1400,
-      "sw": 570,
-      "sh": 760,
-      "role": "detail",
-      "mats": []
+      "sm": "assets/products/card-holder/02-sm.webp",
+      "sw": 507,
+      "sh": 760
     },
     {
+      "kind": "life",
+      "role": "detail",
+      "mats": [],
+      "src": "edited/DSCF5856.JPG",
       "full": "assets/products/card-holder/03.webp",
-      "sm": "assets/products/card-holder/03-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/card-holder/03-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "detail",
-      "mats": []
+      "sh": 507
     },
     {
-      "full": "assets/products/card-holder/04.webp",
-      "sm": "assets/products/card-holder/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5946.JPG",
+      "full": "assets/products/card-holder/04.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/card-holder/04-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/card-holder/05.webp",
-      "sm": "assets/products/card-holder/05-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5950.JPG",
+      "full": "assets/products/card-holder/05.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/card-holder/05-sm.webp",
+      "sw": 760,
+      "sh": 507
     }
   ],
   "namecard-stand": [
     {
-      "full": "assets/products/namecard-stand/01.webp",
-      "sm": "assets/products/namecard-stand/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF6061.JPG",
+      "full": "assets/products/namecard-stand/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/namecard-stand/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/namecard-stand/02.webp",
-      "sm": "assets/products/namecard-stand/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF6049.JPG",
+      "full": "assets/products/namecard-stand/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/namecard-stand/02-sm.webp",
+      "sw": 760,
+      "sh": 507
     }
   ],
   "pen": [
     {
-      "full": "assets/products/pen/01.webp",
-      "sm": "assets/products/pen/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5832.JPG",
+      "full": "assets/products/pen/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/pen/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/pen/02.webp",
-      "sm": "assets/products/pen/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5834.JPG",
+      "full": "assets/products/pen/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/pen/02-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/pen/03.webp",
-      "sm": "assets/products/pen/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5876.JPG",
+      "full": "assets/products/pen/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/pen/03-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/pen/04.webp",
-      "sm": "assets/products/pen/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5874.JPG",
+      "full": "assets/products/pen/04.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/pen/04-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "wood"
+      ],
+      "src": "pack/G25_DSCF5874.png",
+      "full": "assets/products/pen/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pen/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "notebook-set": [
     {
-      "full": "assets/products/notebook-set/01.webp",
-      "sm": "assets/products/notebook-set/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5879.JPG",
+      "full": "assets/products/notebook-set/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/notebook-set/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/notebook-set/02.webp",
-      "sm": "assets/products/notebook-set/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5878.JPG",
+      "full": "assets/products/notebook-set/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/notebook-set/02-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/notebook-set/03.webp",
-      "sm": "assets/products/notebook-set/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5882.JPG",
+      "full": "assets/products/notebook-set/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/notebook-set/03-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/notebook-set/04.webp",
-      "sm": "assets/products/notebook-set/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "cork"
-      ]
+      ],
+      "src": "edited/DSCF5892.JPG",
+      "full": "assets/products/notebook-set/04.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/notebook-set/04-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "pack/G26_DSCF5878.png",
+      "full": "assets/products/notebook-set/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/notebook-set/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "cork"
+      ],
+      "src": "pack/G28_DSCF5892.png",
+      "full": "assets/products/notebook-set/p02.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/notebook-set/p02-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "pen-holder": [
     {
-      "full": "assets/products/pen-holder/01.webp",
-      "sm": "assets/products/pen-holder/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5930.JPG",
+      "full": "assets/products/pen-holder/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/pen-holder/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/pen-holder/02.webp",
-      "sm": "assets/products/pen-holder/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5777.JPG",
+      "full": "assets/products/pen-holder/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/pen-holder/02-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/pen-holder/03.webp",
-      "sm": "assets/products/pen-holder/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5774.JPG",
+      "full": "assets/products/pen-holder/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/pen-holder/03-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/pen-holder/04.webp",
-      "sm": "assets/products/pen-holder/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5931.JPG",
+      "full": "assets/products/pen-holder/04.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/pen-holder/04-sm.webp",
+      "sw": 760,
+      "sh": 507
     }
   ],
   "phone-stand": [
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "edited/DSCF5826.JPG",
       "full": "assets/products/phone-stand/01.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/phone-stand/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": []
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "edited/DSCF5830.JPG",
       "full": "assets/products/phone-stand/02.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/phone-stand/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "scene",
-      "mats": []
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "edited/DSCF5844.JPG",
       "full": "assets/products/phone-stand/03.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/phone-stand/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": []
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "edited/DSCF5847.JPG",
       "full": "assets/products/phone-stand/04.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/phone-stand/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
-      "role": "scene",
-      "mats": []
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "edited/DSCF5859.JPG",
       "full": "assets/products/phone-stand/05.webp",
-      "sm": "assets/products/phone-stand/05-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/phone-stand/05-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": []
+      "sh": 507
     },
     {
-      "full": "assets/products/phone-stand/06.webp",
-      "sm": "assets/products/phone-stand/06-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5925.JPG",
+      "full": "assets/products/phone-stand/06.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/phone-stand/06-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/phone-stand/07.webp",
-      "sm": "assets/products/phone-stand/07-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5927.JPG",
+      "full": "assets/products/phone-stand/07.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/phone-stand/07-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "pack/G19_DSCF5847.png",
+      "full": "assets/products/phone-stand/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/phone-stand/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "wood"
+      ],
+      "src": "pack/G34_DSCF5927.png",
+      "full": "assets/products/phone-stand/p02.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/phone-stand/p02-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "tissue-box": [
     {
-      "full": "assets/products/tissue-box/01.webp",
-      "sm": "assets/products/tissue-box/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5799.JPG",
+      "full": "assets/products/tissue-box/01.webp",
+      "w": 1400,
+      "h": 803,
+      "sm": "assets/products/tissue-box/01-sm.webp",
+      "sw": 760,
+      "sh": 436
     },
     {
-      "full": "assets/products/tissue-box/02.webp",
-      "sm": "assets/products/tissue-box/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5801.JPG",
+      "full": "assets/products/tissue-box/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/tissue-box/02-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/tissue-box/03.webp",
-      "sm": "assets/products/tissue-box/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5913.JPG",
+      "full": "assets/products/tissue-box/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/tissue-box/03-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/tissue-box/04.webp",
-      "sm": "assets/products/tissue-box/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
       "mats": [
         "wood"
-      ]
+      ],
+      "src": "edited/DSCF5911.JPG",
+      "full": "assets/products/tissue-box/04.webp",
+      "w": 1400,
+      "h": 791,
+      "sm": "assets/products/tissue-box/04-sm.webp",
+      "sw": 760,
+      "sh": 429
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "wood"
+      ],
+      "src": "pack/G32_DSCF5911.png",
+      "full": "assets/products/tissue-box/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/tissue-box/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "lighter": [
     {
-      "full": "assets/products/lighter/01.webp",
-      "sm": "assets/products/lighter/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5734.JPG",
+      "full": "assets/products/lighter/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/lighter/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/lighter/02.webp",
-      "sm": "assets/products/lighter/02-sm.webp",
-      "w": 1050,
-      "h": 1400,
-      "sw": 570,
-      "sh": 760,
+      "kind": "life",
       "role": "detail",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5735.JPG",
+      "full": "assets/products/lighter/02.webp",
+      "w": 933,
+      "h": 1400,
+      "sm": "assets/products/lighter/02-sm.webp",
+      "sw": 507,
+      "sh": 760
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "pack/G02_DSCF5735.png",
+      "full": "assets/products/lighter/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/lighter/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "tie-clip": [
     {
-      "full": "assets/products/tie-clip/01.webp",
-      "sm": "assets/products/tie-clip/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5898.JPG",
+      "full": "assets/products/tie-clip/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/tie-clip/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
+      "kind": "life",
+      "role": "detail",
+      "mats": [],
+      "src": "edited/DSCF5899.JPG",
       "full": "assets/products/tie-clip/02.webp",
-      "sm": "assets/products/tie-clip/02-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/tie-clip/02-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "detail",
-      "mats": []
+      "sh": 507
     },
     {
-      "full": "assets/products/tie-clip/03.webp",
-      "sm": "assets/products/tie-clip/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
-      "mats": []
+      "mats": [],
+      "src": "edited/DSCF5896.JPG",
+      "full": "assets/products/tie-clip/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/tie-clip/03-sm.webp",
+      "sw": 760,
+      "sh": 507
     }
   ],
   "luggage-tag": [
     {
+      "kind": "life",
+      "role": "main",
+      "mats": [
+        "leather"
+      ],
+      "src": "edited/DSCF6040.JPG",
       "full": "assets/products/luggage-tag/01.webp",
+      "w": 1400,
+      "h": 933,
       "sm": "assets/products/luggage-tag/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
       "sw": 760,
-      "sh": 570,
+      "sh": 507
+    },
+    {
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
-    },
-    {
+      ],
+      "src": "edited/DSCF6031.JPG",
       "full": "assets/products/luggage-tag/02.webp",
-      "sm": "assets/products/luggage-tag/02-sm.webp",
       "w": 1400,
-      "h": 1050,
+      "h": 933,
+      "sm": "assets/products/luggage-tag/02-sm.webp",
       "sw": 760,
-      "sh": 570,
-      "role": "main",
-      "mats": [
-        "leather"
-      ]
+      "sh": 507
     },
     {
-      "full": "assets/products/luggage-tag/03.webp",
-      "sm": "assets/products/luggage-tag/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "cork"
-      ]
+      ],
+      "src": "edited/DSCF6037.JPG",
+      "full": "assets/products/luggage-tag/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/luggage-tag/03-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/luggage-tag/04.webp",
-      "sm": "assets/products/luggage-tag/04-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "scene",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF6028.JPG",
+      "full": "assets/products/luggage-tag/04.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/luggage-tag/04-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "cork"
+      ],
+      "src": "pack/G50_DSCF6037.png",
+      "full": "assets/products/luggage-tag/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/luggage-tag/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "leather-bracelet": [
     {
-      "full": "assets/products/leather-bracelet/01.webp",
-      "sm": "assets/products/leather-bracelet/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF6008.JPG",
+      "full": "assets/products/leather-bracelet/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/leather-bracelet/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/leather-bracelet/02.webp",
-      "sm": "assets/products/leather-bracelet/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF6012.JPG",
+      "full": "assets/products/leather-bracelet/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/leather-bracelet/02-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/leather-bracelet/03.webp",
-      "sm": "assets/products/leather-bracelet/03-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF6014.JPG",
+      "full": "assets/products/leather-bracelet/03.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/leather-bracelet/03-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "leather"
+      ],
+      "src": "pack/G46_DSCF6008.png",
+      "full": "assets/products/leather-bracelet/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/leather-bracelet/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ],
   "leather-folio": [
     {
-      "full": "assets/products/leather-folio/01.webp",
-      "sm": "assets/products/leather-folio/01-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "main",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5824.JPG",
+      "full": "assets/products/leather-folio/01.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/leather-folio/01-sm.webp",
+      "sw": 760,
+      "sh": 507
     },
     {
-      "full": "assets/products/leather-folio/02.webp",
-      "sm": "assets/products/leather-folio/02-sm.webp",
-      "w": 1400,
-      "h": 1050,
-      "sw": 760,
-      "sh": 570,
+      "kind": "life",
       "role": "detail",
       "mats": [
         "leather"
-      ]
+      ],
+      "src": "edited/DSCF5825.JPG",
+      "full": "assets/products/leather-folio/02.webp",
+      "w": 1400,
+      "h": 933,
+      "sm": "assets/products/leather-folio/02-sm.webp",
+      "sw": 760,
+      "sh": 507
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [
+        "leather"
+      ],
+      "src": "pack/G15_DSCF5825.png",
+      "full": "assets/products/leather-folio/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/leather-folio/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    }
+  ],
+  "pet-tag": [
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A01_PetTag_CatTeal_01.png",
+      "full": "assets/products/pet-tag/01.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/01-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A01_PetTag_CatTeal_scene.png",
+      "full": "assets/products/pet-tag/02.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/02-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A02_PetTag_CatBlack_01.png",
+      "full": "assets/products/pet-tag/03.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/03-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A02_PetTag_CatBlack_scene.png",
+      "full": "assets/products/pet-tag/04.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/04-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A03_PetTag_MetalBone_05.png",
+      "full": "assets/products/pet-tag/05.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/05-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A03_PetTag_MetalBone_scene.png",
+      "full": "assets/products/pet-tag/06.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/06-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A04_PetTag_BlueFlowerBone_01.png",
+      "full": "assets/products/pet-tag/07.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/07-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A04_PetTag_BlueFlowerBone_scene.png",
+      "full": "assets/products/pet-tag/08.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/08-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A05_PetTag_BrownPaw_01.png",
+      "full": "assets/products/pet-tag/09.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/09-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A05_PetTag_BrownPaw_scene.png",
+      "full": "assets/products/pet-tag/10.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/10-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A06_PetTag_BrownBone_01.png",
+      "full": "assets/products/pet-tag/11.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/11-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A07_PetTag_CamoBone_01.png",
+      "full": "assets/products/pet-tag/12.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/12-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A08_PetTag_NavyPawRound_01.png",
+      "full": "assets/products/pet-tag/13.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/13-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A08_PetTag_NavyPawRound_04.png",
+      "full": "assets/products/pet-tag/14.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/14-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A09_PetTag_BlackBone_01.png",
+      "full": "assets/products/pet-tag/15.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/15-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A09_PetTag_BlackBone_04.png",
+      "full": "assets/products/pet-tag/16.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/pet-tag/16-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A01_PetTag_CatTeal.png",
+      "full": "assets/products/pet-tag/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A02_PetTag_CatBlack.png",
+      "full": "assets/products/pet-tag/p02.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/p02-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A03_PetTag_MetalBone.png",
+      "full": "assets/products/pet-tag/p03.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/p03-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A04_PetTag_BlueFlowerBone.png",
+      "full": "assets/products/pet-tag/p04.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/p04-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A05_PetTag_BrownPaw.png",
+      "full": "assets/products/pet-tag/p05.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/p05-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A06_PetTag_BrownBone.png",
+      "full": "assets/products/pet-tag/p06.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/p06-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A07_PetTag_CamoBone.png",
+      "full": "assets/products/pet-tag/p07.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/p07-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A08_PetTag_NavyPawRound.png",
+      "full": "assets/products/pet-tag/p08.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/p08-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A09_PetTag_BlackBone.png",
+      "full": "assets/products/pet-tag/p09.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/p09-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "hero",
+      "role": "hero",
+      "mats": [],
+      "src": "old_hero/A01_PetTag_CatTeal_Hero.png",
+      "full": "assets/products/pet-tag/h01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/h01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "hero",
+      "role": "hero",
+      "mats": [],
+      "src": "old_hero/A02_PetTag_CatBlack_Hero.png",
+      "full": "assets/products/pet-tag/h02.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/h02-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "hero",
+      "role": "hero",
+      "mats": [],
+      "src": "old_hero/A04_PetTag_BlueFlowerBone_Hero.png",
+      "full": "assets/products/pet-tag/h03.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/pet-tag/h03-sm.webp",
+      "sw": 760,
+      "sh": 505
+    }
+  ],
+  "emoji-keychain": [
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A13_Emoji_Tongue_01.png",
+      "full": "assets/products/emoji-keychain/01.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/01-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A13_Emoji_Tongue_02.png",
+      "full": "assets/products/emoji-keychain/02.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/02-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A14_Emoji_Grin_01.png",
+      "full": "assets/products/emoji-keychain/03.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/03-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A14_Emoji_Grin_02.png",
+      "full": "assets/products/emoji-keychain/04.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/04-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A14_Emoji_Grin_06.png",
+      "full": "assets/products/emoji-keychain/05.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/05-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A15_Emoji_Kiss_01.png",
+      "full": "assets/products/emoji-keychain/06.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/06-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A16_Emoji_Devil_01.png",
+      "full": "assets/products/emoji-keychain/07.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/07-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A16_Emoji_Devil_06.png",
+      "full": "assets/products/emoji-keychain/08.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/08-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A17_Emoji_Angry_01.png",
+      "full": "assets/products/emoji-keychain/09.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/09-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A17_Emoji_Angry_06.png",
+      "full": "assets/products/emoji-keychain/10.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/emoji-keychain/10-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A13_Emoji_Tongue.png",
+      "full": "assets/products/emoji-keychain/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/emoji-keychain/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A14_Emoji_Grin.png",
+      "full": "assets/products/emoji-keychain/p02.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/emoji-keychain/p02-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A15_Emoji_Kiss.png",
+      "full": "assets/products/emoji-keychain/p03.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/emoji-keychain/p03-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A16_Emoji_Devil.png",
+      "full": "assets/products/emoji-keychain/p04.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/emoji-keychain/p04-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A17_Emoji_Angry.png",
+      "full": "assets/products/emoji-keychain/p05.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/emoji-keychain/p05-sm.webp",
+      "sw": 760,
+      "sh": 505
+    }
+  ],
+  "rubber-heart": [
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A19_Rubber_Hearts_01.png",
+      "full": "assets/products/rubber-heart/01.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/rubber-heart/01-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A19_Rubber_Hearts_03.png",
+      "full": "assets/products/rubber-heart/02.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/rubber-heart/02-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A19_Rubber_Hearts.png",
+      "full": "assets/products/rubber-heart/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/rubber-heart/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    }
+  ],
+  "tumbler": [
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A21_Tumbler_Bus_01.png",
+      "full": "assets/products/tumbler/01.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/tumbler/01-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A21_Tumbler_Bus_03.png",
+      "full": "assets/products/tumbler/02.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/tumbler/02-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A21_Tumbler_Train_01.png",
+      "full": "assets/products/tumbler/03.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/tumbler/03-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A21_Tumbler_Train_02.png",
+      "full": "assets/products/tumbler/04.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/tumbler/04-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A21_Tumbler_Bus.png",
+      "full": "assets/products/tumbler/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/tumbler/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    }
+  ],
+  "photo-frame": [
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A23_Frame_Underwater_01.png",
+      "full": "assets/products/photo-frame/01.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/photo-frame/01-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A23_Frame_Underwater.png",
+      "full": "assets/products/photo-frame/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/photo-frame/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    }
+  ],
+  "flipflop-keychain": [
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A24_FlipFlops_01.png",
+      "full": "assets/products/flipflop-keychain/01.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/flipflop-keychain/01-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A24_FlipFlops.png",
+      "full": "assets/products/flipflop-keychain/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/flipflop-keychain/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    }
+  ],
+  "maple-keychain": [
+    {
+      "kind": "life",
+      "role": "main",
+      "mats": [],
+      "src": "old_life/A12_MapleLeaf_Plain_01.png",
+      "full": "assets/products/maple-keychain/01.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/maple-keychain/01-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "life",
+      "role": "scene",
+      "mats": [],
+      "src": "old_life/A12_MapleLeaf_Plain_06.png",
+      "full": "assets/products/maple-keychain/02.webp",
+      "w": 1400,
+      "h": 1400,
+      "sm": "assets/products/maple-keychain/02-sm.webp",
+      "sw": 760,
+      "sh": 760
+    },
+    {
+      "kind": "pack",
+      "role": "pack",
+      "mats": [],
+      "src": "old_pack/A12_MapleLeaf_Plain.png",
+      "full": "assets/products/maple-keychain/p01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/maple-keychain/p01-sm.webp",
+      "sw": 760,
+      "sh": 505
+    },
+    {
+      "kind": "hero",
+      "role": "hero",
+      "mats": [],
+      "src": "old_hero/A12_MapleLeaf_Plain_Hero.png",
+      "full": "assets/products/maple-keychain/h01.webp",
+      "w": 1400,
+      "h": 930,
+      "sm": "assets/products/maple-keychain/h01-sm.webp",
+      "sw": 760,
+      "sh": 505
     }
   ]
 }
